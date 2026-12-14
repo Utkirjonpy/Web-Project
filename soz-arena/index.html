@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>So'z Arena</title>
+<meta name="claude:search" content="An interactive English vocabulary game with about 10,000 words grouped into 180 topics, translated into Uzbek. Players pick a topic and learn through flashcards, a timed quiz with combos, pair matching, spelling and a 60-second speed round, earning XP and keeping a daily streak with spaced repetition. Bold blue and lime arcade-style look, like Duolingo or Quizlet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0c0e1c);--ink:light-dark(#12131a,#f1f0ff);--card:light-dark(#fff,#171a33);--line:light-dark(#e2ddd0,#272b4d);--mute:light-dark(#62626e,#a0a3c8);--blue:#2337ff;--lime:#c8ff2e;--red:#ff4d6d;--hd:'Unbounded',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Manrope',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.btn{border-radius:14px;padding:10px 18px;font-weight:800;background:var(--card);border:2px solid var(--line)}
+.btn.lime{background:var(--lime);color:#12131a;border-color:var(--lime)}
+.btn.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:22px 0 30px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-family:var(--hd);font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center}
+.logo b{background:var(--lime);color:#12131a;border-radius:8px;padding:2px 8px}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 12px;font-weight:800;font-size:14px;white-space:nowrap}
+.chip i{font-style:normal;color:var(--lime)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:28px;align-items:end}
+.hero h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+.hero p{max-width:34em;opacity:.9;margin:12px 0 0}
+.lvl{margin-top:18px;max-width:420px}
+.lvl .bar{height:12px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
+.lvl .bar span{display:block;height:100%;background:var(--lime);border-radius:9px;transition:width .5s}
+.lvl small{display:flex;justify-content:space-between;font-weight:700;margin-top:6px;opacity:.9}
+.play{display:grid;gap:12px}
+.pcard{background:#fff;color:#12131a;border-radius:22px;padding:18px;display:flex;align-items:center;gap:14px;text-align:start;width:100%;box-shadow:0 6px 0 rgba(0,0,0,.25);transition:transform .15s}
+.pcard:hover{transform:translateY(-2px)}
+.pcard .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;flex:none;font-family:var(--hd);font-weight:800;font-size:20px}
+.pcard b{display:block;font-family:var(--hd);font-size:17px}
+.pcard span{color:#555;font-size:14px}
+@media(max-width:760px){.herogrid{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div class="top">
+   <div class="logo">So'z <b>Arena</b></div>
+   <div class="stats">
+    <span class="chip">🔥 <i id="sStreak">0</i> kun</span>
+    <span class="chip">⚡ <i id="sXp">0</i> XP</span>
+    <span class="chip">✅ <i id="sLearn">0</i> yodlangan</span>
+    <button class="chip" id="mute" aria-label="Ovoz">🔊</button>
+   </div>
+  </div>
+  <div class="herogrid">
+   <div>
+    <h1>10 000 so'z.<br>180 mavzu. Bitta arena.</h1>
+    <p>Kitobdagi har bir mavzu — alohida daraja. Kartochka, test, juftlik, yozish va 60 soniyalik tezkor raund bilan o'ynang. Unutayotgan so'zlaringiz o'zi qaytib keladi.</p>
+    <div class="lvl"><div class="bar"><span id="lvlBar" style="width:0"></span></div><small><span id="lvlTxt">1-daraja</span><span id="lvlNext"></span></small></div>
+   </div>
+   <div class="play" id="heroPlay"></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:24px 0 12px}
+.search{flex:1 1 260px;font:inherit;font-size:16px;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.secs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:thin}
+.sec{flex:none;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:800;font-size:14px}
+.sec[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;padding-bottom:50px}
+.unit{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;text-align:start;display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s}
+.unit:hover{transform:translateY(-3px);border-color:var(--blue)}
+.unit .n{font-family:var(--hd);font-weight:800;font-size:28px;color:var(--blue);line-height:1}
+.unit h3{font-size:15px;font-weight:600;line-height:1.25}
+.unit small{color:var(--mute);font-weight:700}
+.pb{height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.pb span{display:block;height:100%;background:var(--blue)}
+.unit.done{border-color:var(--lime)}.unit.done .pb span{background:#7fb800}
+.found{color:var(--mute);font-size:13px}
+.empty{padding:40px 0;color:var(--mute);font-weight:700}
+</style>
+<main class="wrap" id="home">
+ <div class="tools">
+  <input class="search" id="q" type="search" placeholder="Mavzu yoki inglizcha so'z qidiring…" autocomplete="off">
+ </div>
+ <div class="secs" id="secs"></div>
+ <div class="grid" id="grid"><p class="empty">Yuklanmoqda…</p></div>
+</main>
+
+<style>
+#unitView{display:none;padding-bottom:60px}
+.uhead{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:24px 0 16px}
+.uhead h2{font-size:clamp(26px,4vw,40px);flex:1 1 300px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.mode{border-radius:20px;padding:18px;text-align:start;color:#12131a;display:flex;flex-direction:column;gap:4px;min-height:120px;justify-content:flex-end;box-shadow:0 5px 0 rgba(0,0,0,.18);transition:transform .15s}
+.mode:hover{transform:translateY(-3px)}.mode:disabled{opacity:.45;transform:none;cursor:not-allowed}
+.mode b{font-family:var(--hd);font-size:18px}.mode span{font-size:13px;font-weight:700;opacity:.75}
+.trbox{background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:14px 16px;margin-bottom:18px;font-weight:700}
+.wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+.w{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 8px 8px 14px;display:flex;align-items:center;gap:10px}
+.w div{flex:1}.w b{display:block}.w span{color:var(--mute);font-size:14px}
+.w .bx{font-size:12px;font-weight:800;border-radius:8px;padding:2px 7px;background:var(--line)}
+.w .bx.m{background:var(--lime);color:#12131a}
+.spk{width:44px;height:44px;border-radius:12px;flex:none}
+.spk:hover{background:var(--line)}
+</style>
+<section class="wrap" id="unitView">
+ <div class="uhead">
+  <button class="btn" id="back">← Mavzular</button>
+  <h2 id="uTitle"></h2>
+ </div>
+ <div id="trBox" class="trbox" hidden></div>
+ <div class="modes" id="modes"></div>
+ <div class="wl" id="wlist"></div>
+</section>
+
+<style>
+#game{position:fixed;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}
+#game.on{display:flex}
+.gtop{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:2px solid var(--line)}
+.gtop .gp{flex:1;height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.gtop .gp span{display:block;height:100%;background:var(--blue);transition:width .3s}
+.gtop .sc{font-family:var(--hd);font-weight:800}
+.gbody{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:20px}
+.stage{width:100%;max-width:640px;text-align:center}
+.combo{font-family:var(--hd);font-weight:800;color:var(--blue);height:26px}
+.big{font-family:var(--hd);font-weight:800;font-size:clamp(28px,6vw,46px);line-height:1.1;margin:14px 0 6px;overflow-wrap:anywhere}
+.sub{color:var(--mute);font-weight:700}
+.opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:22px}
+.opt{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;font-weight:800;font-size:17px;box-shadow:0 4px 0 var(--line);min-height:70px}
+.opt:hover{border-color:var(--blue)}
+.opt.ok{background:var(--lime);border-color:#7fb800;color:#12131a}
+.opt.no{background:var(--red);border-color:var(--red);color:#fff}
+.timer{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:10px}
+.timer span{display:block;height:100%;background:var(--red);width:100%}
+.fc{perspective:1200px;height:300px;margin:10px auto 20px;max-width:440px;touch-action:pan-y;user-select:none}
+.fci{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip .fci{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;cursor:pointer}
+.face.f{background:var(--blue);color:#fff}.face.b{background:var(--lime);color:#12131a;transform:rotateY(180deg)}
+.face .big{color:inherit}.face .sub{color:inherit;opacity:.8}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.tile{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;font-weight:800;min-height:62px;transition:opacity .3s,transform .2s}
+.tile.sel{border-color:var(--blue);background:var(--blue);color:#fff}
+.tile.gone{opacity:0;pointer-events:none;transform:scale(.9)}
+.tile.no{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.inp{width:100%;font:inherit;font-size:22px;font-weight:800;text-align:center;padding:14px;border-radius:16px;border:3px solid var(--line);background:var(--card);color:var(--ink);margin-top:18px}
+.inp.ok{border-color:#7fb800}.inp.no{border-color:var(--red)}
+.res .big{font-size:clamp(44px,9vw,72px);color:var(--blue)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.kpis div{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px}
+.kpis b{display:block;font-family:var(--hd);font-size:24px}
+.miss{text-align:start;background:var(--card);border-radius:16px;padding:12px 16px;margin:0 0 18px;border:2px solid var(--line)}
+.pop{animation:pop .35s}@keyframes pop{50%{transform:scale(1.12)}}
+.burst{position:fixed;pointer-events:none;width:10px;height:10px;border-radius:2px;z-index:30;animation:fly 1s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(400deg);opacity:0}}
+@media(max-width:480px){.opts{grid-template-columns:1fr}.fc{height:250px}}
+</style>
+<div id="game" role="dialog" aria-modal="true" aria-label="O'yin">
+ <div class="gtop">
+  <button class="btn" id="gx" aria-label="Yopish">✕</button>
+  <div class="gp"><span id="gp"></span></div>
+  <div class="sc" id="gsc">0</div>
+ </div>
+ <div class="gbody"><div class="stage" id="stage"></div></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const INT=[0,1,2,4,8,16];
+const dayNum=()=>{const d=new Date();return Math.round(new Date(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const POS={n:'ot',v:"fe'l",adj:'sifat',adv:'ravish',num:'son',phr:'ibora',prep:"ko'makchi"};
+const MODES=[
+ {id:'cards',t:'Kartochka',d:"Ag'daring, suring, yodlang",c:'#c8ff2e'},
+ {id:'quiz',t:'Test',d:'10 soniya, 4 variant, kombo',c:'#8fd3ff'},
+ {id:'match',t:'Juftlik',d:'Tez-tez juftini toping',c:'#ffb3c7'},
+ {id:'spell',t:'Yozish',d:"Inglizchasini o'zingiz yozing",c:'#ffd84d'},
+ {id:'speed',t:'Tezkor 60',d:"To'g'ri yoki noto'g'ri?",c:'#b9a7ff'}];
+
+let D=null,curU=0,secF=-1;
+let me=LS.get('sa_me',{xp:0,streak:0,day:0,last:0,best:0});
+let prog=LS.get('sa_prog',{});
+let tr=LS.get('sa_tr',{});
+let db=null,uid=null,sample=null,muted=LS.get('sa_mute',false);
+
+/* ---------- audio ---------- */
+let ac=null;
+function beep(ok){if(muted)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';const t=ac.currentTime;
+ if(ok){o.frequency.setValueAtTime(660,t);o.frequency.setValueAtTime(990,t+.08)}else{o.frequency.setValueAtTime(220,t);o.frequency.setValueAtTime(160,t+.1)}
+ g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.26)}catch(e){}}
+function say(t){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(clean(t).split(',')[0]);u.lang='en-US';u.rate=.9;s.speak(u)}catch(e){}}
+function clean(t){return String(t).replace(/\((US|UK)\)/g,'').replace(/\s+/g,' ').trim()}
+$('#mute').textContent=muted?'🔇':'🔊';
+$('#mute').onclick=()=>{muted=!muted;LS.set('sa_mute',muted);$('#mute').textContent=muted?'🔇':'🔊'};
+
+/* ---------- progress ---------- */
+const syncT={};
+function saveUnit(u){LS.set('sa_prog',prog);if(!db||!uid)return;clearTimeout(syncT[u]);syncT[u]=setTimeout(()=>{db.doc(`data/users/${uid}/u${u}`).set({k:'u',u,b:prog[u]||{}}).catch(()=>{})},1500)}
+let meT;function saveMe(){LS.set('sa_me',me);if(!db||!uid)return;clearTimeout(meT);meT=setTimeout(()=>{db.doc(`data/users/${uid}/me`).set({k:'me',...me}).catch(()=>{})},1500)}
+function grade(w,ok){const P=prog[w.u]=prog[w.u]||{};const b=P[w.en]?P[w.en][0]:0;const nb=ok?Math.min(5,b+1):0;P[w.en]=[nb,dayNum()+INT[nb]];saveUnit(w.u)}
+function addXp(n){const d=dayNum();if(me.last!==d){me.streak=me.last===d-1?me.streak+1:1;me.last=d}me.xp+=n;saveMe();stats()}
+const level=x=>Math.floor(Math.sqrt(x/60))+1;
+function stats(){
+ $('#sXp').textContent=me.xp;$('#sStreak').textContent=me.last>=dayNum()-1?me.streak:0;
+ let L=0;for(const u in prog)for(const k in prog[u])if(prog[u][k][0]>=3)L++;$('#sLearn').textContent=L;
+ const lv=level(me.xp),a=60*(lv-1)**2,b=60*lv**2;$('#lvlTxt').textContent=lv+'-daraja';$('#lvlNext').textContent=(b-me.xp)+' XP keyingisigacha';
+ $('#lvlBar').style.width=Math.round((me.xp-a)/(b-a)*100)+'%';
+}
+function due(){const d=dayNum(),out=[];for(const u in prog){const T=tr[u];if(!T)continue;for(const en in prog[u]){const [b,dd]=prog[u][en];if(dd<=d&&T[en])out.push({en,uz:T[en],u:+u,p:pos(+u,en)})}}return out}
+function pos(u,en){const r=D&&D.units[u-1].find(x=>x[0]===en);return r?r[1]:''}
+function words(u){const T=tr[u]||{};return D.units[u-1].filter(x=>T[x[0]]).map(([en,p])=>({en,p,uz:T[en],u}))}
+function unitPct(u){const P=prog[u]||{},n=D.units[u-1].length;let m=0;for(const k in P)if(P[k][0]>=3)m++;return Math.round(m/n*100)}
+
+/* ---------- home ---------- */
+function heroPlay(){
+ const dv=due().length,last=LS.get('sa_last',1);
+ $('#heroPlay').innerHTML=`
+ <button class="pcard" id="hpDue"><span class="ic" style="background:var(--lime)">${dv}</span><div><b>Kunlik takror</b><span>${dv?dv+" ta so'z sizni kutyapti":"Hozircha takrorlash yo'q — yangi mavzu oching"}</span></div></button>
+ <button class="pcard" id="hpCont"><span class="ic" style="background:#ffd84d">${last}</span><div><b>Davom ettirish</b><span>${D?esc(D.titles[last-1]):''}</span></div></button>`;
+ $('#hpDue').onclick=()=>{const L=due();if(L.length<4){toast("Takror uchun kamida 4 ta so'z kerak. Avval biror mavzuni o'ynang!");return}play('quiz',shuf(L).slice(0,20),'Kunlik takror')};
+ $('#hpCont').onclick=()=>openUnit(last);
+}
+function renderSecs(){
+ $('#secs').innerHTML=[`<button class="sec" data-s="-1" aria-pressed="${secF<0}">Hammasi</button>`,...D.sections.map((s,i)=>`<button class="sec" data-s="${i}" aria-pressed="${secF===i}">${esc(s[0])}</button>`)].join('');
+ $('#secs').onclick=e=>{const b=e.target.closest('.sec');if(!b)return;secF=+b.dataset.s;renderSecs();renderGrid()};
+}
+function renderGrid(){
+ const q=$('#q').value.trim().toLowerCase();let ids=[];
+ for(let u=1;u<=180;u++){
+  if(secF>=0){const s=D.sections[secF];if(u<s[1]||u>s[2])continue}
+  let hit='';
+  if(q){const t=D.titles[u-1].toLowerCase().includes(q);const w=D.units[u-1].filter(x=>x[0].toLowerCase().includes(q)||(tr[u]&&String(tr[u][x[0]]||'').toLowerCase().includes(q)));if(!t&&!w.length)continue;if(w.length)hit=w.slice(0,3).map(x=>x[0]).join(', ')}
+  ids.push([u,hit]);
+ }
+ $('#grid').innerHTML=ids.length?ids.map(([u,hit])=>{const p=unitPct(u);return`<button class="unit${p>=80?' done':''}" data-u="${u}"><span class="n">${u}</span><h3>${esc(D.titles[u-1])}</h3><small>${D.units[u-1].length} so'z · ${p}%${prog[u]?'':' · yangi'}</small><div class="pb"><span style="width:${p}%"></span></div>${hit?`<span class="found">${esc(hit)}</span>`:''}</button>`}).join(''):'<p class="empty">Hech narsa topilmadi.</p>';
+}
+$('#grid').onclick=e=>{const b=e.target.closest('.unit');if(b)openUnit(+b.dataset.u)};
+$('#q').oninput=()=>renderGrid();
+
+/* ---------- unit ---------- */
+function show(v){$('#home').style.display=v?'none':'';$('#unitView').style.display=v?'block':'none';window.scrollTo(0,0)}
+function openUnit(u){curU=u;LS.set('sa_last',u);try{history.replaceState(null,'','#u'+u)}catch(e){}show(true);$('#uTitle').textContent=u+'. '+D.titles[u-1];renderUnit();if(!tr[u]||Object.keys(tr[u]).length<D.units[u-1].length*0.9)loadTr(u)}
+function renderUnit(){
+ const u=curU,W=words(u),ok=W.length>=4,P=prog[u]||{};
+ $('#modes').innerHTML=MODES.map(m=>`<button class="mode" data-m="${m.id}" style="background:${m.c}" ${ok?'':'disabled'}><b>${m.t}</b><span>${m.d}</span></button>`).join('');
+ const T=tr[u]||{};
+ $('#wlist').innerHTML=D.units[u-1].map(([en,p])=>{const b=P[en]?P[en][0]:-1;return`<div class="w"><div><b>${esc(en)}</b><span>${T[en]?esc(T[en]):'…'} · ${POS[p]||p}</span></div>${b>=0?`<span class="bx${b>=3?' m':''}">${b>=3?'yodlandi':b+'/5'}</span>`:''}<button class="spk" data-say="${esc(en)}" aria-label="Talaffuz">🔊</button></div>`}).join('');
+}
+$('#modes').onclick=e=>{const b=e.target.closest('.mode');if(!b||b.disabled)return;const W=words(curU);play(b.dataset.m,deck(W,b.dataset.m==='match'?18:b.dataset.m==='speed'?W.length:15),D.titles[curU-1],W)};
+$('#wlist').onclick=e=>{const b=e.target.closest('.spk');if(b)say(b.dataset.say)};
+$('#back').onclick=()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}show(false);renderGrid();heroPlay()};
+function deck(W,k){const d=dayNum();return shuf(W).map(w=>{const s=(prog[w.u]||{})[w.en];return[w,s?(s[1]<=d?0:2+s[0]):1]}).sort((a,b)=>a[1]-b[1]).slice(0,k).map(x=>x[0])}
+
+/* ---------- translation ---------- */
+async function loadTr(u){
+ const box=$('#trBox');box.hidden=false;box.textContent='Tarjimalar yuklanmoqda…';
+ if(db){try{const s=await db.doc('tr/u'+u).get();if(s.exists&&s.data().t){tr[u]={...s.data().t,...(tr[u]||{})};LS.set('sa_tr',tr);if(curU===u)renderUnit()}}catch(e){}}
+ const need=D.units[u-1].filter(x=>!(tr[u]||{})[x[0]]);
+ if(!need.length){box.hidden=true;return}
+ if(!sample){try{sample=await window.claude?.use('sample')}catch(e){}}
+ if(!sample){box.textContent="Bu mavzuning o'zbekcha tarjimasi hali yo'q va bu oynada Claude'dan tarjima so'rab bo'lmaydi. Sahifani claude.ai ichida oching.";return}
+ const total=need.length;let done=0;
+ for(let i=0;i<need.length;i+=60){
+  const ch=need.slice(i,i+60);box.textContent=`Claude so'zlarni o'zbekchaga tarjima qilmoqda: ${done}/${total}`;
+  const prompt=`You translate English dictionary entries into Uzbek (Latin script) for a vocabulary game. Topic: "${D.titles[u-1]}". For each entry give the most common short Uzbek meaning (1-4 words) that fits this topic. Ignore (US)/(UK) tags. Part of speech is given: n noun, v verb, adj adjective, adv adverb, phr phrase. For phrases give a natural Uzbek phrase. Return ONLY a JSON array of strings, same order and same length (${ch.length}).\nEntries: ${JSON.stringify(ch.map(x=>x[0]+' ['+x[1]+']'))}`;
+  try{const r=await sample(prompt,{modelTier:'quick'});const m=(r.text||'').match(/\[[\s\S]*\]/);const arr=m?JSON.parse(m[0]):[];
+   tr[u]=tr[u]||{};ch.forEach((x,j)=>{if(typeof arr[j]==='string'&&arr[j].trim())tr[u][x[0]]=arr[j].trim()});done+=ch.length;LS.set('sa_tr',tr);if(curU===u)renderUnit()}
+  catch(e){box.textContent=e&&e.code==='rate_limited'?"Juda ko'p so'rov — bir daqiqadan so'ng mavzuni qayta oching.":e&&e.code==='not_granted'?"Tarjima uchun Claude'ga ruxsat berilmadi.":"Tarjimada xato bo'ldi — mavzuni qayta oching.";return}
+ }
+ box.hidden=true;
+ if(db){try{await db.doc('tr/u'+u).set({t:tr[u]})}catch(e){}}
+}
+
+/* ---------- game shell ---------- */
+let G=null;
+const stage=()=>$('#stage');
+function gp(i,n){$('#gp').style.width=Math.round(i/n*100)+'%'}
+function sc(v){const e=$('#gsc');e.textContent=v;e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')}
+function closeGame(){if(G&&G.stop)G.stop();G=null;$('#game').classList.remove('on');document.body.style.overflow='';if(curU&&$('#unitView').style.display==='block')renderUnit();stats();heroPlay()}
+$('#gx').onclick=closeGame;
+document.addEventListener('keydown',e=>{if(!G)return;if(e.key==='Escape')return closeGame();G.key&&G.key(e)});
+function burst(){for(let i=0;i<24;i++){const s=document.createElement('i');s.className='burst';s.style.left='50%';s.style.top='40%';s.style.background=['#c8ff2e','#2337ff','#ff4d6d','#ffd84d'][i%4];s.style.setProperty('--x',(Math.random()*600-300)+'px');s.style.setProperty('--y',(Math.random()*500-300)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),1100)}}
+function toast(t){const s=document.createElement('div');s.textContent=t;s.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:800;z-index:40;max-width:90vw';document.body.appendChild(s);setTimeout(()=>s.remove(),2800)}
+function play(mode,list,title,pool){
+ pool=pool||list;$('#game').classList.add('on');document.body.style.overflow='hidden';gp(0,1);sc(0);
+ G={mode,list,title,pool,score:0,right:0,wrong:0,combo:0,miss:[]};
+ ({cards,quiz,match,spell,speed})[mode]();
+}
+function finish(extra){
+ const g=G;if(!g)return;if(g.stop)g.stop();gp(1,1);const tot=g.right+g.wrong,acc=tot?Math.round(g.right/tot*100):0,xp=Math.max(5,Math.round(g.score/2));addXp(xp);
+ if(acc>=80)burst();
+ const miss=[...new Map(g.miss.map(w=>[w.en,w])).values()].slice(0,8);
+ stage().innerHTML=`<div class="res"><div class="sub">${esc(g.title)}</div><div class="big">${g.score}</div><div class="sub">${extra||(acc>=90?'Zo\'r! Siz bu so\'zlarni bilasiz.':acc>=60?'Yaxshi! Yana bir raund — va yodlanadi.':'Qiyin bo\'ldi — kartochkalar bilan qaytaring.')}</div>
+ <div class="kpis"><div><b>+${xp}</b>XP</div><div><b>${acc}%</b>aniqlik</div><div><b>${g.best||0}</b>eng uzun kombo</div></div>
+ ${miss.length?`<div class="miss"><b>Xato qilingan so'zlar:</b><br>${miss.map(w=>esc(w.en)+' — '+esc(w.uz)).join('<br>')}</div>`:''}
+ <div class="row"><button class="btn blue" id="again">Yana o'ynash</button><button class="btn" id="out">Chiqish</button></div></div>`;
+ $('#again').onclick=()=>{const W=g.pool;play(g.mode,g.mode==='speed'?W:deck(W,g.mode==='match'?18:15),g.title,W)};$('#out').onclick=closeGame;
+ g.key=null;g.done=true;
+}
+function hit(w,ok){const g=G;if(ok){g.right++;g.combo++;g.best=Math.max(g.best||0,g.combo);g.score+=10*Math.min(5,1+Math.floor(g.combo/3))}else{g.wrong++;g.combo=0;g.miss.push(w)}grade(w,ok);beep(ok);sc(g.score)}
+const comboTxt=()=>G.combo>=3?`🔥 Kombo ×${Math.min(5,1+Math.floor(G.combo/3))}`:'';
+
+/* ---------- cards ---------- */
+function cards(){
+ const g=G;let i=0;
+ const draw=()=>{if(i>=g.list.length)return finish();gp(i,g.list.length);const w=g.list[i];
+  stage().innerHTML=`<div class="sub">${i+1} / ${g.list.length} · bosib ag'daring, chapga/o'ngga suring</div>
+  <div class="fc" id="fc"><div class="fci"><div class="face f"><div class="big">${esc(w.en)}</div><div class="sub">${POS[w.p]||''}</div></div><div class="face b"><div class="big">${esc(w.uz)}</div><div class="sub">${esc(w.en)}</div></div></div></div>
+  <div class="row"><button class="btn" id="cNo">← Bilmayman</button><button class="btn" id="cSay">🔊</button><button class="btn lime" id="cYes">Bilaman →</button></div>`;
+  const fc=$('#fc'),inner=fc.firstElementChild;let x0=null,dx=0;
+  fc.onpointerdown=e=>{x0=e.clientX;dx=0;fc.setPointerCapture(e.pointerId)};
+  fc.onpointermove=e=>{if(x0===null)return;dx=e.clientX-x0;fc.style.transform=`translateX(${dx}px) rotate(${dx/20}deg)`};
+  fc.onpointerup=()=>{const d=dx;x0=null;fc.style.transform='';if(Math.abs(d)>90)ans(d>0);else if(Math.abs(d)<8){fc.classList.toggle('flip');if(fc.classList.contains('flip'))say(w.en)}};
+  $('#cNo').onclick=()=>ans(false);$('#cYes').onclick=()=>ans(true);$('#cSay').onclick=()=>say(w.en);
+  say(w.en);
+ };
+ const ans=ok=>{hit(g.list[i],ok);i++;draw()};
+ g.key=e=>{if(e.key==='ArrowLeft')ans(false);else if(e.key==='ArrowRight')ans(true);else if(e.key===' '){e.preventDefault();$('#fc')?.classList.toggle('flip')}};
+ draw();
+}
+
+/* ---------- quiz ---------- */
+function quiz(){
+ const g=G;let i=0,tm=null,lock=false;
+ g.stop=()=>clearInterval(tm);
+ const draw=()=>{if(!G||G!==g)return;if(i>=g.list.length)return finish();gp(i,g.list.length);lock=false;
+  const w=g.list[i],rev=i%2===1,others=shuf(g.pool.filter(x=>x.en!==w.en&&x.uz!==w.uz)).slice(0,3),opts=shuf([w,...others]);
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">${rev?"Inglizchasini toping":"Tarjimasini toping"} · ${i+1}/${g.list.length}</div><div class="big">${esc(rev?w.uz:w.en)}</div>
+  <div class="timer"><span id="tb"></span></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(rev?o.en:o.uz)}</button>`).join('')}</div>`;
+  if(!rev)say(w.en);
+  const t0=Date.now(),L=10000;clearInterval(tm);tm=setInterval(()=>{const r=1-(Date.now()-t0)/L;const tb=$('#tb');if(tb)tb.style.width=Math.max(0,r*100)+'%';if(r<=0)pick(-1)},100);
+  const pick=k=>{if(lock)return;lock=true;clearInterval(tm);const ok=k>=0&&opts[k]===w;
+   stage().querySelectorAll('.opt').forEach((b,j)=>{if(opts[j]===w)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+   hit(w,ok);if(rev&&ok)say(w.en);i++;setTimeout(draw,ok?650:1400)};
+  stage().querySelector('.opts').onclick=e=>{const b=e.target.closest('.opt');if(b)pick(+b.dataset.k)};
+  g.key=e=>{const n=+e.key;if(n>=1&&n<=4)pick(n-1)};
+ };
+ draw();
+}
+
+/* ---------- match ---------- */
+function match(){
+ const g=G,rounds=[];for(let i=0;i<g.list.length;i+=6)if(g.list.slice(i,i+6).length>=3)rounds.push(g.list.slice(i,i+6));
+ let r=0,t0=Date.now(),tm=setInterval(()=>{if(!g.done)$('#gsc').textContent=g.score+' · '+Math.round((Date.now()-t0)/1000)+'s'},500);g.stop=()=>clearInterval(tm);
+ const draw=()=>{if(r>=rounds.length){const s=Math.round((Date.now()-t0)/1000);g.score+=Math.max(0,300-s*3);return finish(`${s} soniyada hammasi topildi!`)}
+  gp(r,rounds.length);const R=rounds[r],L=shuf(R),Rt=shuf(R);let sel=null,left=R.length;
+  stage().innerHTML=`<div class="sub">${r+1}-raund / ${rounds.length} · juftini bosing</div><div class="tiles">${L.map((w,k)=>`<button class="tile" data-s="e" data-i="${R.indexOf(w)}" style="grid-column:1;grid-row:${k+1}">${esc(w.en)}</button>`).join('')}${Rt.map((w,k)=>`<button class="tile" data-s="u" data-i="${R.indexOf(w)}" style="grid-column:2;grid-row:${k+1}">${esc(w.uz)}</button>`).join('')}</div>`;
+  stage().querySelector('.tiles').onclick=e=>{const b=e.target.closest('.tile');if(!b||b.classList.contains('gone'))return;
+   if(!sel||sel.dataset.s===b.dataset.s){sel&&sel.classList.remove('sel');sel=b;b.classList.add('sel');if(b.dataset.s==='e')say(R[+b.dataset.i].en);return}
+   const w=R[+b.dataset.i];
+   if(sel.dataset.i===b.dataset.i){hit(w,true);sel.classList.add('gone');b.classList.add('gone');sel=null;if(--left===0){r++;setTimeout(draw,350)}}
+   else{const a=sel;a.classList.remove('sel');[a,b].forEach(x=>{x.classList.remove('no');void x.offsetWidth;x.classList.add('no')});G.wrong++;G.combo=0;G.miss.push(R[+a.dataset.i]);grade(R[+a.dataset.i],false);beep(false);sel=null}};
+ };
+ draw();
+}
+
+/* ---------- spell ---------- */
+function forms(en){const c=clean(en).toLowerCase();return[c,...c.split(/\s*[,/]\s*/)].map(s=>s.replace(/[’'?.!]/g,'').replace(/\s+/g,' ').trim()).filter(Boolean)}
+function spell(){
+ const g=G;let i=0,hint=0;
+ const draw=()=>{if(i>=g.list.length)return finish();gp(i,g.list.length);hint=0;const w=g.list[i],target=forms(w.en)[1]||forms(w.en)[0];
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">Inglizcha yozing · ${i+1}/${g.list.length}</div><div class="big">${esc(w.uz)}</div><div class="sub" id="hn">${target.replace(/[a-z]/g,'_ ')} (${target.length} harf)</div>
+  <form id="sf"><input class="inp" id="si" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Javob"></form>
+  <div class="row" style="margin-top:14px"><button class="btn" id="sh">Yordam (harf)</button><button class="btn" id="sk">O'tkazish</button><button class="btn lime" id="sg">Tekshirish</button></div>`;
+  const inp=$('#si');inp.focus();
+  const check=()=>{const v=inp.value.toLowerCase().replace(/[’'?.!]/g,'').replace(/\s+/g,' ').trim();if(!v)return;const ok=forms(w.en).includes(v);
+   inp.classList.add(ok?'ok':'no');inp.disabled=true;if(!ok)$('#hn').textContent='To\'g\'risi: '+clean(w.en);
+   hit(w,ok&&hint<2);if(ok&&hint)G.score-=5*hint;say(w.en);i++;setTimeout(draw,ok?800:1800)};
+  $('#sf').onsubmit=e=>{e.preventDefault();check()};$('#sg').onclick=check;
+  $('#sk').onclick=()=>{inp.disabled=true;$('#hn').textContent='To\'g\'risi: '+clean(w.en);hit(w,false);say(w.en);i++;setTimeout(draw,1600)};
+  $('#sh').onclick=()=>{hint=Math.min(target.length,hint+1);$('#hn').textContent=target.slice(0,hint)+target.slice(hint).replace(/[a-z]/g,'_ ');inp.focus()};
+ };
+ g.key=null;draw();
+}
+
+/* ---------- speed ---------- */
+function speed(){
+ const g=G,P=g.pool,L=60000,t0=Date.now();let cur=null,truth=true;
+ const tm=setInterval(()=>{const r=1-(Date.now()-t0)/L;gp(1-r,1);if(r<=0){clearInterval(tm);const b=me.best||0;if(g.score>b){me.best=g.score;saveMe()}finish(g.score>b?'Yangi rekord! 🏆':'Rekordingiz: '+b)}},200);g.stop=()=>clearInterval(tm);
+ const next=()=>{if(g.done)return;cur=P[Math.random()*P.length|0];truth=Math.random()<.5;let shown=cur.uz;if(!truth){const o=P.filter(x=>x.uz!==cur.uz);shown=o[Math.random()*o.length|0].uz}
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="big">${esc(cur.en)}</div><div class="sub" style="font-size:22px">= ${esc(shown)} ?</div>
+  <div class="opts"><button class="opt" id="vf">✕ Noto'g'ri</button><button class="opt" id="vt">✓ To'g'ri</button></div><div class="sub" style="margin-top:12px">Klaviatura: ← / →</div>`;
+  $('#vf').onclick=()=>ans(false);$('#vt').onclick=()=>ans(true)};
+ const ans=v=>{if(g.done)return;const ok=v===truth;hit(cur,ok);const b=stage().querySelector(v?'#vt':'#vf');b&&b.classList.add(ok?'ok':'no');setTimeout(next,ok?220:700)};
+ g.key=e=>{if(e.key==='ArrowLeft')ans(false);else if(e.key==='ArrowRight')ans(true)};
+ next();
+}
+
+/* ---------- boot ---------- */
+stats();
+(async()=>{
+ try{const r=await fetch('words.json');D=await r.json()}catch(e){$('#grid').innerHTML='<p class="empty">So\'zlar yuklanmadi. Sahifani yangilang.</p>';return}
+ D.units.forEach((L,i)=>{const u=i+1,b={};for(const x of L)if(x[2])b[x[0]]=x[2];tr[u]={...b,...(tr[u]||{})}});
+ renderSecs();renderGrid();heroPlay();
+ const m=location.hash.match(/^#u(\d+)$/);if(m&&+m[1]>=1&&+m[1]<=180)openUnit(+m[1]);
+})();
+(async()=>{
+ try{
+  if(!window.claude)return;
+  db=await window.claude.use('db');const user=await window.claude.use('user');uid=user?await user.id():null;
+  if(db&&uid){const s=await db.collection('data/users/'+uid).get();
+   for(const d of s.docs){const v=d.data();if(v.k==='me'){me.xp=Math.max(me.xp,v.xp||0);me.best=Math.max(me.best||0,v.best||0);if((v.last||0)>me.last){me.last=v.last;me.streak=v.streak}}
+    else if(v.k==='u'&&v.b){const P=prog[v.u]=prog[v.u]||{};for(const en in v.b){if(!P[en]||v.b[en][1]>P[en][1])P[en]=v.b[en]}}}
+   LS.set('sa_prog',prog);LS.set('sa_me',me);stats();if(D){renderGrid();heroPlay()}}
+  if(db&&D){/* pull shared translations for units shown later on demand */}
+ }catch(e){}
+})();
+}
+</script>
+</body>
+</html>
