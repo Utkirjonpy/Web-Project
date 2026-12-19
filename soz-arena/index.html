@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>So'z Arena</title>
-<meta name="claude:search" content="An interactive English vocabulary game with about 10,000 words grouped into 180 topics, translated into Uzbek. Players pick a topic and learn through flashcards, a timed quiz with combos, pair matching, spelling and a 60-second speed round, earning XP and keeping a daily streak with spaced repetition. Bold blue and lime arcade-style look, like Duolingo or Quizlet.">
+<meta name="claude:search" content="An interactive, illustrated English vocabulary game with about 10,000 words grouped into 180 topics, translated into Uzbek. Players pick a topic and learn through flashcards, a timed quiz with combos, pair matching, spelling and a 60-second speed round, earning XP and keeping a daily streak with spaced repetition. Bold blue and lime arcade-style look, like Duolingo or Quizlet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -109,6 +109,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-o
 .w div{flex:1}.w b{display:block}.w span{color:var(--mute);font-size:14px}
 .w .bx{font-size:12px;font-weight:800;border-radius:8px;padding:2px 7px;background:var(--line)}
 .w .bx.m{background:var(--lime);color:#12131a}
+.wi{width:40px;height:40px;flex:none}
 .spk{width:44px;height:44px;border-radius:12px;flex:none}
 .spk:hover{background:var(--line)}
 </style>
@@ -121,6 +122,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-o
  <div class="modes" id="modes"></div>
  <div class="wl" id="wlist"></div>
 </section>
+
+<footer class="wrap" style="padding-bottom:40px;color:var(--mute);font-size:13px">Rasmlar: <a href="https://openmoji.org" style="color:inherit">OpenMoji</a>, litsenziya <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color:inherit">CC BY-SA 4.0</a>.</footer>
 
 <style>
 #game{position:fixed;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}
@@ -161,6 +164,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-o
 .kpis div{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px}
 .kpis b{display:block;font-family:var(--hd);font-size:24px}
 .miss{text-align:start;background:var(--card);border-radius:16px;padding:12px 16px;margin:0 0 18px;border:2px solid var(--line)}
+.fi{width:104px;height:104px;margin-bottom:8px;background:#fff;border-radius:26px;padding:8px}.qi{width:110px;height:110px;display:block;margin:4px auto 0}.ti{width:26px;height:26px;vertical-align:middle;margin-inline-end:6px}
+@media(max-width:480px){.fi{width:72px;height:72px}.qi{width:80px;height:80px}}
 .pop{animation:pop .35s}@keyframes pop{50%{transform:scale(1.12)}}
 .burst{position:fixed;pointer-events:none;width:10px;height:10px;border-radius:2px;z-index:30;animation:fly 1s ease-out forwards}
 @keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(400deg);opacity:0}}
@@ -203,6 +208,10 @@ function beep(ok){if(muted)return;try{ac=ac||new AudioContext();const o=ac.creat
  if(ok){o.frequency.setValueAtTime(660,t);o.frequency.setValueAtTime(990,t+.08)}else{o.frequency.setValueAtTime(220,t);o.frequency.setValueAtTime(160,t+.1)}
  g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.26)}catch(e){}}
 function say(t){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(clean(t).split(',')[0]);u.lang='en-US';u.rate=.9;s.speak(u)}catch(e){}}
+const SV={},IMG={};
+const pic=(w,c)=>w&&w.i&&SV[w.i]?`<img class="${c}" src="${SV[w.i]}" alt="">`:'';
+const secOf=u=>D.sections.findIndex(s=>u>=s[1]&&u<=s[2]);
+function loadImgs(units){return Promise.all([...new Set(units.map(secOf))].map(si=>IMG[si]||(IMG[si]=fetch('img/s'+si+'.json').then(r=>r.json()).then(o=>{for(const h in o)SV[h]='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(o[h])}).catch(()=>{IMG[si]=null}))))}
 function clean(t){return String(t).replace(/\((US|UK)\)/g,'').replace(/\s+/g,' ').trim()}
 $('#mute').textContent=muted?'🔇':'🔊';
 $('#mute').onclick=()=>{muted=!muted;LS.set('sa_mute',muted);$('#mute').textContent=muted?'🔇':'🔊'};
@@ -220,9 +229,10 @@ function stats(){
  const lv=level(me.xp),a=60*(lv-1)**2,b=60*lv**2;$('#lvlTxt').textContent=lv+'-daraja';$('#lvlNext').textContent=(b-me.xp)+' XP keyingisigacha';
  $('#lvlBar').style.width=Math.round((me.xp-a)/(b-a)*100)+'%';
 }
-function due(){const d=dayNum(),out=[];for(const u in prog){const T=tr[u];if(!T)continue;for(const en in prog[u]){const [b,dd]=prog[u][en];if(dd<=d&&T[en])out.push({en,uz:T[en],u:+u,p:pos(+u,en)})}}return out}
-function pos(u,en){const r=D&&D.units[u-1].find(x=>x[0]===en);return r?r[1]:''}
-function words(u){const T=tr[u]||{};return D.units[u-1].filter(x=>T[x[0]]).map(([en,p])=>({en,p,uz:T[en],u}))}
+function due(){const d=dayNum(),out=[];for(const u in prog){const T=tr[u];if(!T)continue;for(const en in prog[u]){const [b,dd]=prog[u][en];if(dd<=d&&T[en]){const r=rec(+u,en);out.push({en,uz:T[en],u:+u,p:r?r[1]:'',i:r?r[3]:''})}}}return out}
+function rec(u,en){return D&&D.units[u-1].find(x=>x[0]===en)}
+function pos(u,en){const r=rec(u,en);return r?r[1]:''}
+function words(u){const T=tr[u]||{};return D.units[u-1].filter(x=>T[x[0]]).map(([en,p,,i])=>({en,p,uz:T[en],u,i}))}
 function unitPct(u){const P=prog[u]||{},n=D.units[u-1].length;let m=0;for(const k in P)if(P[k][0]>=3)m++;return Math.round(m/n*100)}
 
 /* ---------- home ---------- */
@@ -231,7 +241,7 @@ function heroPlay(){
  $('#heroPlay').innerHTML=`
  <button class="pcard" id="hpDue"><span class="ic" style="background:var(--lime)">${dv}</span><div><b>Kunlik takror</b><span>${dv?dv+" ta so'z sizni kutyapti":"Hozircha takrorlash yo'q — yangi mavzu oching"}</span></div></button>
  <button class="pcard" id="hpCont"><span class="ic" style="background:#ffd84d">${last}</span><div><b>Davom ettirish</b><span>${D?esc(D.titles[last-1]):''}</span></div></button>`;
- $('#hpDue').onclick=()=>{const L=due();if(L.length<4){toast("Takror uchun kamida 4 ta so'z kerak. Avval biror mavzuni o'ynang!");return}play('quiz',shuf(L).slice(0,20),'Kunlik takror')};
+ $('#hpDue').onclick=async()=>{const L=due();if(L.length<4){toast("Takror uchun kamida 4 ta so'z kerak. Avval biror mavzuni o'ynang!");return}const S=shuf(L).slice(0,20);await loadImgs(S.map(w=>w.u));play('quiz',S,'Kunlik takror')};
  $('#hpCont').onclick=()=>openUnit(last);
 }
 function renderSecs(){
@@ -253,12 +263,12 @@ $('#q').oninput=()=>renderGrid();
 
 /* ---------- unit ---------- */
 function show(v){$('#home').style.display=v?'none':'';$('#unitView').style.display=v?'block':'none';window.scrollTo(0,0)}
-function openUnit(u){curU=u;LS.set('sa_last',u);try{history.replaceState(null,'','#u'+u)}catch(e){}show(true);$('#uTitle').textContent=u+'. '+D.titles[u-1];renderUnit();if(!tr[u]||Object.keys(tr[u]).length<D.units[u-1].length*0.9)loadTr(u)}
+function openUnit(u){curU=u;LS.set('sa_last',u);try{history.replaceState(null,'','#u'+u)}catch(e){}show(true);$('#uTitle').textContent=u+'. '+D.titles[u-1];renderUnit();loadImgs([u]).then(()=>{if(curU===u)renderUnit()});if(!tr[u]||Object.keys(tr[u]).length<D.units[u-1].length*0.9)loadTr(u)}
 function renderUnit(){
  const u=curU,W=words(u),ok=W.length>=4,P=prog[u]||{};
  $('#modes').innerHTML=MODES.map(m=>`<button class="mode" data-m="${m.id}" style="background:${m.c}" ${ok?'':'disabled'}><b>${m.t}</b><span>${m.d}</span></button>`).join('');
  const T=tr[u]||{};
- $('#wlist').innerHTML=D.units[u-1].map(([en,p])=>{const b=P[en]?P[en][0]:-1;return`<div class="w"><div><b>${esc(en)}</b><span>${T[en]?esc(T[en]):'…'} · ${POS[p]||p}</span></div>${b>=0?`<span class="bx${b>=3?' m':''}">${b>=3?'yodlandi':b+'/5'}</span>`:''}<button class="spk" data-say="${esc(en)}" aria-label="Talaffuz">🔊</button></div>`}).join('');
+ $('#wlist').innerHTML=D.units[u-1].map(([en,p,,i])=>{const b=P[en]?P[en][0]:-1;return`<div class="w">${pic({i},'wi')}<div><b>${esc(en)}</b><span>${T[en]?esc(T[en]):'…'} · ${POS[p]||p}</span></div>${b>=0?`<span class="bx${b>=3?' m':''}">${b>=3?'yodlandi':b+'/5'}</span>`:''}<button class="spk" data-say="${esc(en)}" aria-label="Talaffuz">🔊</button></div>`}).join('');
 }
 $('#modes').onclick=e=>{const b=e.target.closest('.mode');if(!b||b.disabled)return;const W=words(curU);play(b.dataset.m,deck(W,b.dataset.m==='match'?18:b.dataset.m==='speed'?W.length:15),D.titles[curU-1],W)};
 $('#wlist').onclick=e=>{const b=e.target.closest('.spk');if(b)say(b.dataset.say)};
@@ -319,7 +329,7 @@ function cards(){
  const g=G;let i=0;
  const draw=()=>{if(i>=g.list.length)return finish();gp(i,g.list.length);const w=g.list[i];
   stage().innerHTML=`<div class="sub">${i+1} / ${g.list.length} · bosib ag'daring, chapga/o'ngga suring</div>
-  <div class="fc" id="fc"><div class="fci"><div class="face f"><div class="big">${esc(w.en)}</div><div class="sub">${POS[w.p]||''}</div></div><div class="face b"><div class="big">${esc(w.uz)}</div><div class="sub">${esc(w.en)}</div></div></div></div>
+  <div class="fc" id="fc"><div class="fci"><div class="face f">${pic(w,'fi')}<div class="big">${esc(w.en)}</div><div class="sub">${POS[w.p]||''}</div></div><div class="face b">${pic(w,'fi')}<div class="big">${esc(w.uz)}</div><div class="sub">${esc(w.en)}</div></div></div></div>
   <div class="row"><button class="btn" id="cNo">← Bilmayman</button><button class="btn" id="cSay">🔊</button><button class="btn lime" id="cYes">Bilaman →</button></div>`;
   const fc=$('#fc'),inner=fc.firstElementChild;let x0=null,dx=0;
   fc.onpointerdown=e=>{x0=e.clientX;dx=0;fc.setPointerCapture(e.pointerId)};
@@ -339,7 +349,7 @@ function quiz(){
  g.stop=()=>clearInterval(tm);
  const draw=()=>{if(!G||G!==g)return;if(i>=g.list.length)return finish();gp(i,g.list.length);lock=false;
   const w=g.list[i],rev=i%2===1,others=shuf(g.pool.filter(x=>x.en!==w.en&&x.uz!==w.uz)).slice(0,3),opts=shuf([w,...others]);
-  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">${rev?"Inglizchasini toping":"Tarjimasini toping"} · ${i+1}/${g.list.length}</div><div class="big">${esc(rev?w.uz:w.en)}</div>
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">${rev?"Inglizchasini toping":"Tarjimasini toping"} · ${i+1}/${g.list.length}</div>${pic(w,'qi')}<div class="big">${esc(rev?w.uz:w.en)}</div>
   <div class="timer"><span id="tb"></span></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(rev?o.en:o.uz)}</button>`).join('')}</div>`;
   if(!rev)say(w.en);
   const t0=Date.now(),L=10000;clearInterval(tm);tm=setInterval(()=>{const r=1-(Date.now()-t0)/L;const tb=$('#tb');if(tb)tb.style.width=Math.max(0,r*100)+'%';if(r<=0)pick(-1)},100);
@@ -358,7 +368,7 @@ function match(){
  let r=0,t0=Date.now(),tm=setInterval(()=>{if(!g.done)$('#gsc').textContent=g.score+' · '+Math.round((Date.now()-t0)/1000)+'s'},500);g.stop=()=>clearInterval(tm);
  const draw=()=>{if(r>=rounds.length){const s=Math.round((Date.now()-t0)/1000);g.score+=Math.max(0,300-s*3);return finish(`${s} soniyada hammasi topildi!`)}
   gp(r,rounds.length);const R=rounds[r],L=shuf(R),Rt=shuf(R);let sel=null,left=R.length;
-  stage().innerHTML=`<div class="sub">${r+1}-raund / ${rounds.length} · juftini bosing</div><div class="tiles">${L.map((w,k)=>`<button class="tile" data-s="e" data-i="${R.indexOf(w)}" style="grid-column:1;grid-row:${k+1}">${esc(w.en)}</button>`).join('')}${Rt.map((w,k)=>`<button class="tile" data-s="u" data-i="${R.indexOf(w)}" style="grid-column:2;grid-row:${k+1}">${esc(w.uz)}</button>`).join('')}</div>`;
+  stage().innerHTML=`<div class="sub">${r+1}-raund / ${rounds.length} · juftini bosing</div><div class="tiles">${L.map((w,k)=>`<button class="tile" data-s="e" data-i="${R.indexOf(w)}" style="grid-column:1;grid-row:${k+1}">${pic(w,'ti')}${esc(w.en)}</button>`).join('')}${Rt.map((w,k)=>`<button class="tile" data-s="u" data-i="${R.indexOf(w)}" style="grid-column:2;grid-row:${k+1}">${esc(w.uz)}</button>`).join('')}</div>`;
   stage().querySelector('.tiles').onclick=e=>{const b=e.target.closest('.tile');if(!b||b.classList.contains('gone'))return;
    if(!sel||sel.dataset.s===b.dataset.s){sel&&sel.classList.remove('sel');sel=b;b.classList.add('sel');if(b.dataset.s==='e')say(R[+b.dataset.i].en);return}
    const w=R[+b.dataset.i];
@@ -373,7 +383,7 @@ function forms(en){const c=clean(en).toLowerCase();return[c,...c.split(/\s*[,/]\
 function spell(){
  const g=G;let i=0,hint=0;
  const draw=()=>{if(i>=g.list.length)return finish();gp(i,g.list.length);hint=0;const w=g.list[i],target=forms(w.en)[1]||forms(w.en)[0];
-  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">Inglizcha yozing · ${i+1}/${g.list.length}</div><div class="big">${esc(w.uz)}</div><div class="sub" id="hn">${target.replace(/[a-z]/g,'_ ')} (${target.length} harf)</div>
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="sub">Inglizcha yozing · ${i+1}/${g.list.length}</div>${pic(w,'qi')}<div class="big">${esc(w.uz)}</div><div class="sub" id="hn">${target.replace(/[a-z]/g,'_ ')} (${target.length} harf)</div>
   <form id="sf"><input class="inp" id="si" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Javob"></form>
   <div class="row" style="margin-top:14px"><button class="btn" id="sh">Yordam (harf)</button><button class="btn" id="sk">O'tkazish</button><button class="btn lime" id="sg">Tekshirish</button></div>`;
   const inp=$('#si');inp.focus();
@@ -392,7 +402,7 @@ function speed(){
  const g=G,P=g.pool,L=60000,t0=Date.now();let cur=null,truth=true;
  const tm=setInterval(()=>{const r=1-(Date.now()-t0)/L;gp(1-r,1);if(r<=0){clearInterval(tm);const b=me.best||0;if(g.score>b){me.best=g.score;saveMe()}finish(g.score>b?'Yangi rekord! 🏆':'Rekordingiz: '+b)}},200);g.stop=()=>clearInterval(tm);
  const next=()=>{if(g.done)return;cur=P[Math.random()*P.length|0];truth=Math.random()<.5;let shown=cur.uz;if(!truth){const o=P.filter(x=>x.uz!==cur.uz);shown=o[Math.random()*o.length|0].uz}
-  stage().innerHTML=`<div class="combo">${comboTxt()}</div><div class="big">${esc(cur.en)}</div><div class="sub" style="font-size:22px">= ${esc(shown)} ?</div>
+  stage().innerHTML=`<div class="combo">${comboTxt()}</div>${pic(cur,'qi')}<div class="big">${esc(cur.en)}</div><div class="sub" style="font-size:22px">= ${esc(shown)} ?</div>
   <div class="opts"><button class="opt" id="vf">✕ Noto'g'ri</button><button class="opt" id="vt">✓ To'g'ri</button></div><div class="sub" style="margin-top:12px">Klaviatura: ← / →</div>`;
   $('#vf').onclick=()=>ans(false);$('#vt').onclick=()=>ans(true)};
  const ans=v=>{if(g.done)return;const ok=v===truth;hit(cur,ok);const b=stage().querySelector(v?'#vt':'#vf');b&&b.classList.add(ok?'ok':'no');setTimeout(next,ok?220:700)};
