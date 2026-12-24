@@ -1,0 +1,161 @@
+#Birds and bugs|Qushlar va hasharotlar
+>Balkonda kimdir uya qurgan.
+Y:There's a [nest] on our balcony!
+M:Is it a pigeon or a [swallow]?
+Y:I don't know, but there's also a [spider] and it's huge.
+M:Nope. I'm moving out. I only accept [butterflies].
+pigeon=kaptar;sparrow=chumchuq;crow=qarg'a;eagle=burgut;owl=boyo'g'li;swallow=qaldirg'och;stork=laylak;swan=oqqush;penguin=pingvin;peacock=tovus;ostrich=tuyaqush;woodpecker=qizilishton;nest=uya;wing=qanot;feather=pat;beak=tumshuq;butterflies=kapalaklar;bee=asalari;wasp=ari;ant=chumoli;spider=o'rgimchak;mosquito=chivin;fly=pashsha;beetle=qo'ng'iz;ladybird=xonqizi;dragonfly=ninachi;caterpillar=kapalak qurti;cockroach=suvarak;scorpion=chayon;web=o'rgimchak to'ri;sting=chaqmoq
+#Sea creatures|Dengiz jonivorlari
+>Akvariumda. Leo va Annaning birinchi uchrashuvi, siz tasodifan u yerdasiz.
+L:Shh! Pretend you don't know me. Look at the [sharks].
+Y:Fine. Hi Anna! Did you see the [jellyfish]?
+Anna:Yes! But I love the [dolphins] most. They're so clever.
+L:Did you know an [octopus] has three hearts? Like me today.
+shark=akula;sharks=akulalar;whale=kit;dolphins=delfinlar;seal=tyulen;walrus=morj;octopus=sakkizoyoq;squid=kalmar;jellyfish=meduza;starfish=dengiz yulduzi;seahorse=dengiz oti;turtle=dengiz toshbaqasi;lobster=omar;eel=ilonbaliq;swordfish=qilichbaliq;stingray=skat;pufferfish=shar baliq;coral=marjon;oyster=ustritsa;pearl=marvarid;fin=suzgich qanot;gills=jabralar;scales=baliq tangachalari;tentacles=paypaslagichlar;shoal=baliqlar galasi;aquarium=akvarium;dive=sho'ng'imoq;float=suv yuzida turmoq
+#Free time|Bo'sh vaqt
+>Dam olish kuni. Rejalar?
+M:Any plans? We could [play board games].
+Y:I wanted to [go for a run], but it's raining.
+M:Then let's [bake a cake] and watch something.
+Y:Deal. And later you can teach me to [play the guitar].
+hobby=sevimli mashg'ulot;read a book=kitob o'qimoq;listen to music=musiqa tinglamoq;watch a film=film ko'rmoq;play the guitar=gitara chalmoq;play chess=shaxmat o'ynamoq;play board games=stol o'yinlari o'ynamoq;play video games=video o'yin o'ynamoq;take photos=suratga olmoq;draw=rasm chizmoq;knit=to'qimoq;sew=tikmoq;bake a cake=tort pishirmoq;do yoga=yoga qilmoq;go for a run=yugurishga chiqmoq;go to the gym=sport zaliga bormoq;go hiking=tog'ga sayohatga chiqmoq;go fishing=baliq ovlashga bormoq;go shopping=xaridga bormoq;go to a concert=konsertga bormoq;meet friends=do'stlar bilan uchrashmoq;have a picnic=piknik qilmoq;visit a museum=muzeyga bormoq;collect stamps=marka yig'moq;volunteer=ko'ngilli bo'lib ishlamoq;chat online=internetda suhbatlashmoq;stay at home=uyda qolmoq
+#Actions|Harakatlar
+>Skalodrom zalida birinchi mashg'ulot.
+Coach:Okay, [climb] up slowly. Don't look down!
+Y:I can't [reach] the next one!
+Coach:Then [jump]! I'm here to catch you.
+Y:Aaa! ...Okay, now help me [lift] myself up from the floor.
+walk=yurmoq;run=yugurmoq;jump=sakramoq;climb=tirmashmoq;crawl=emaklamoq;hop=bir oyoqda sakramoq;kick=tepmoq;throw=otmoq, uloqtirmoq;catch=ilib olmoq;hit=urmoq;push=itarmoq;pull=tortmoq;lift=ko'tarmoq;carry=ko'tarib yurmoq;drop=tushirib yubormoq;reach=qo'li yetmoq;touch=tegmoq;point=ko'rsatmoq (barmoq bilan);fall=yiqilmoq;hide=yashirinmoq;whisper=shivirlamoq;shout=baqirmoq;sing=kuylamoq;dance=raqsga tushmoq;build=qurmoq;count=sanamoq;think=o'ylamoq;remember=eslamoq;forget=unutmoq;understand=tushunmoq
+#Sports|Sport turlari
+>Shahar olimpiadasi. Jamoangiz nomzod qidiryapti.
+T:We need one more person for [volleyball].
+Y:I'm better at [table tennis], honestly.
+T:And Maya?
+M:I did [martial arts] for ten years. Who wants to argue?
+football=futbol;basketball=basketbol;volleyball=voleybol;tennis=tennis;table tennis=stol tennisi;badminton=badminton;handball=qo'l to'pi;ice hockey=xokkey;baseball=beysbol;golf=golf;athletics=yengil atletika;long jump=uzunlikka sakrash;high jump=balandlikka sakrash;hurdles=to'siqlar osha yugurish;gymnastics=gimnastika;weightlifting=og'ir atletika;wrestling=kurash;boxing=boks;martial arts=yakkakurash;fencing=qilichbozlik;archery=kamondan otish;swimming=suzish;diving=suvga sakrash;rowing=eshkak eshish;sailing=yelkanli qayiq sporti;cycling=velosport;horse riding=ot sporti;skiing=chang'i sporti;skating=konkida uchish;climbing=alpinizm
+#Football|Futbol
+>Pabda final o'yini.
+L:Come on, [pass] the ball! Oh no...
+Y:That was a clear [foul]! Where is the referee looking?!
+L:Yes! It's a [penalty]!
+Y:The [goalkeeper] looks nervous... GOOOAL!
+pitch=futbol maydoni;goal=gol;goalkeeper=darvozabon;goalpost=darvoza ustuni;net=to'r;defender=himoyachi;midfielder=yarim himoyachi;striker=hujumchi;captain=sardor;referee=hakam;coach=murabbiy;substitute=zaxira o'yinchi;kick-off=o'yin boshlanishi;half-time=tanaffus;extra time=qo'shimcha vaqt;corner kick=burchak to'pi;free kick=jarima to'pi;penalty=penalti;foul=qoidabuzarlik;offside=o'yindan tashqari holat;yellow card=sariq kartochka;red card=qizil kartochka;pass=to'p uzatmoq;score=gol urmoq;save=to'pni qaytarmoq;draw=durang;win=yutmoq;lose=yutqazmoq;fans=muxlislar;stadium=stadion
+#Sports equipment|Sport anjomlari
+>Sport do'konida Tom bilan.
+Y:I need a [racket] and some balls.
+T:Try this one. Do you have [knee pads] too?
+Y:For tennis? No! But I do need a [water bottle].
+T:And a [medal] for all this shopping.
+racket=raketka;baseball bat=beysbol tayog'i;golf club=golf tayog'i;boxing gloves=boks qo'lqopi;knee pads=tizza himoyasi;goggles=suv ko'zoynagi;swimming cap=suzish shapkasi;life jacket=qutqaruv jileti;skis=chang'i;snowboard=snoubord;skateboard=skeytbord;roller skates=rolikli konki;fishing rod=qarmoq;bow=yoy (kamon);arrow=o'q (kamon uchun);dumbbells=gantellar;treadmill=yugurish yo'lakchasi;exercise mat=mashq gilamchasi;whistle=hushtak;stopwatch=sekundomer;water bottle=suv idishi;medal=medal;trophy=kubok;swimming pool=basseyn;tennis court=tennis korti;golf course=golf maydoni;ice rink=muz maydoni;running track=yugurish yo'lagi;boxing ring=boks ringi;finish line=marra chizig'i
+#Books|Kitoblar
+>Maya sizga kitob tavsiya qildi va siz tonggacha o'qidingiz.
+M:Did you finish the [novel]?
+Y:At 4 a.m.! It's a real [page-turner].
+M:I told you! And the [plot] at the end?
+Y:Stop, no spoilers. Leo is on [chapter] three!
+novel=roman;short story=hikoya;poetry=she'riyat;biography=biografiya;autobiography=avtobiografiya;crime fiction=detektiv asar;science fiction=ilmiy fantastika;non-fiction=hujjatli adabiyot;cookbook=pazandalik kitobi;children's book=bolalar kitobi;comic=komiks;dictionary=lug'at;magazine=jurnal;newspaper=gazeta;author=muallif;character=qahramon, personaj;plot=syujet;chapter=bob;title=sarlavha;cover=muqova;contents=mundarija;publisher=nashriyot;bestseller=eng ko'p sotilgan kitob;page-turner=qo'ldan qo'yib bo'lmaydigan kitob;review=taqriz;flick through=varaqlab chiqmoq;hardback=qattiq muqovali kitob;paperback=yumshoq muqovali kitob;e-reader=elektron kitob o'qigich;bookshop=kitob do'koni
+#Music|Musiqa
+>Leoning guruhiga bitta odam yetishmayapti.
+L:Our [drummer] is sick and the concert is on Saturday!
+Y:I can only play three chords on the guitar.
+L:Perfect, that's punk! [Rehearse] with us tonight.
+Y:Okay, but who writes the [lyrics]?
+musical instrument=musiqa asbobi;guitar=gitara;violin=skripka;cello=violonchel;piano=pianino;keyboard=klavishli sintezator;drums=barabanlar;drummer=barabanchi;trumpet=truba;flute=nay;saxophone=saksofon;accordion=akkordeon;harp=arfa;singer=qo'shiqchi;band=musiqiy guruh;orchestra=orkestr;choir=xor;conductor=dirijyor;song=qo'shiq;lyrics=qo'shiq matni;tune=kuy;rhythm=ritm;album=albom;chorus=naqorat;rehearse=repetitsiya qilmoq;perform=sahnada chiqmoq;turn up the volume=ovozini balandlatmoq;headphones=quloqchin;sing along=jo'r bo'lib kuylamoq;live music=jonli musiqa
+#Movies and theatre|Kino va teatr
+>Yomg'irli juma. Qaysi filmga borasiz?
+M:How about a [horror film]?
+Y:No way, I live alone in that dark room. A [comedy]?
+M:Fine. Let's sit in the back [row].
+Y:And I hope the [ending] is happy this time.
+cinema=kinoteatr;theatre=teatr;comedy=komediya;horror film=qo'rqinchli film;thriller=triller;action film=jangari film;romantic comedy=romantik komediya;documentary=hujjatli film;cartoon=multfilm;musical=myuzikl;play=pyesa, spektakl;opera=opera;ballet=balet;actor=aktyor;director=rejissyor;screenwriter=ssenariy muallifi;cast=aktyorlar tarkibi;villain=yovuz qahramon;hero=bosh qahramon;scene=sahna ko'rinishi;stage=sahna;costume=sahna libosi;special effects=maxsus effektlar;soundtrack=film musiqasi;subtitles=subtitrlar;ending=film yakuni;row=qator;applause=qarsaklar;box office=chipta kassasi;trailer=treyler
+#TV|Televideniye
+>Kechqurun televizor oldida pult uchun kurash.
+M:Give me the [remote control]! My show is starting.
+Y:But there's a great [documentary] on the other channel!
+M:It's the season [finale]!
+Y:Fine. But tomorrow I [change the channel].
+television=televizor;remote control=pult;channel=kanal;programme=ko'rsatuv;the news=yangiliklar;documentary=hujjatli film;soap opera=ko'p qismli melodrama;series=serial;episode=serial qismi;finale=yakuniy qism;season=mavsum;quiz show=viktorina;talk show=tok-shou;reality show=realiti-shou;cooking show=pazandalik ko'rsatuvi;presenter=boshlovchi;viewer=tomoshabin;advert=reklama;turn on=yoqmoq;turn off=o'chirmoq;change the channel=kanalni almashtirmoq;turn down=ovozini pasaytirmoq;record=yozib olmoq;live=jonli efirda;repeat=takroriy ko'rsatuv;satellite dish=sun'iy yo'ldosh antennasi;couch potato=divanda yotadigan dangasa;binge-watch=ketma-ket ko'rib tashlamoq
+#Media and fame|Media va shuhrat
+>Leoning guruhi videosi mashhur bo'lib ketdi!
+L:Two million views! We [went viral]!
+Y:Don't let it [go to your head].
+L:Too late. A journalist wants an [exclusive interview].
+Y:Tomorrow you'll be a [household name].
+celebrity=mashhur shaxs;fame=shuhrat;headline=gazeta sarlavhasi;front page=birinchi sahifa;article=maqola;journalist=jurnalist;editor=muharrir;tabloid=sariq matbuot gazetasi;exclusive interview=eksklyuziv intervyu;press conference=matbuot anjumani;scandal=janjal, mojaro;paparazzi=paparatsi;fan=muxlis;autograph=dastxat;red carpet=qizil gilam;household name=hamma taniydigan shaxs;go to your head=boshni aylantirib qo'ymoq;in the public eye=jamoat e'tiborida;meteoric rise=shiddatli yuksalish;claim to fame=mashhurlik sababi;in the spotlight=diqqat markazida;went viral=internetda tarqalib ketdi;blogger=blogger;follower=obunachi;influencer=influenser;sensational=shov-shuvli;privacy=shaxsiy hayot daxlsizligi
+#Sickness|Kasallik
+>Harorat 38,9. Ishga borolmaysiz.
+Y:Hi Tom, I can't come today. I have a [fever].
+T:Oh no. Is it the [flu]?
+Y:Maybe. I have a [sore throat] and I can't stop coughing.
+T:Stay in bed! Rest and [get well] soon.
+fever=isitma;cold=shamollash;flu=gripp;cough=yo'tal;sore throat=tomoq og'rig'i;runny nose=tumov;headache=bosh og'rig'i;toothache=tish og'rig'i;stomach ache=qorin og'rig'i;backache=bel og'rig'i;rash=toshma;allergy=allergiya;asthma=astma;virus=virus;infection=infeksiya;nausea=ko'ngil aynishi;dizzy=boshi aylangan;swollen=shishgan;itchy=qichiydigan;painful=og'riqli;injury=jarohat;bruise=ko'kargan joy;cut=kesilgan joy;burn=kuygan joy;sprained ankle=qayrilgan to'piq;broken bone=singan suyak;faint=hushidan ketmoq;vomit=qayt qilmoq;get well=sog'aymoq;contagious=yuqumli
+#Medicine|Tibbiyot
+>Shifokor qabulida.
+Doctor:What are your [symptoms]?
+Y:A bad cough and no energy at all.
+Doctor:I'll write you a [prescription]. Take it to the pharmacy.
+Y:Do I need an [injection]? I hate them.
+hospital=kasalxona;ambulance=tez yordam mashinasi;patient=bemor;ward=palata;appointment=qabulga yozilish;symptoms=alomatlar;diagnosis=tashxis;treatment=davolash;prescription=retsept qog'ozi;pharmacy=dorixona;tablet=tabletka;painkiller=og'riq qoldiruvchi;syrup=sirop;ointment=malham;injection=ukol;blood test=qon tahlili;blood pressure=qon bosimi;X-ray=rentgen;stitches=choklar;bandage=bint;plaster=leykoplastir;plaster cast=gips;thermometer=termometr;stethoscope=stetoskop;wheelchair=nogironlik aravachasi;crutches=qo'ltiqtayoq;operation=operatsiya;recover=tuzalmoq;cure=davo;side effect=nojo'ya ta'sir
+#Healthy eating|Sog'lom ovqatlanish
+>Kasallikdan keyin yangi reja.
+M:From today we eat healthy. More [fibre], fewer burgers.
+Y:Okay, but don't take my [caffeine] away.
+M:One coffee is fine. Everything in [moderation].
+Y:And do walnuts count as [protein]?
+protein=oqsil;fibre=kletchatka;carbohydrates=uglevodlar;fat=yog';vitamins=vitaminlar;minerals=minerallar;calcium=kalsiy;iron=temir moddasi;calories=kaloriyalar;caffeine=kofein;cholesterol=xolesterin;sugar-free=shakarsiz;gluten-free=glutensiz;dairy-free=sutsiz;organic=organik;processed food=qayta ishlangan ovqat;ready meal=tayyor ovqat;home-made=uyda tayyorlangan;balanced diet=muvozanatli ovqatlanish;vegetarian=vegetarian;vegan=vegan;nutritious=to'yimli;moderation=me'yor;portion=porsiya;food allergy=ovqat allergiyasi;cut down on=kamroq iste'mol qilmoq;give up=tashlamoq, voz kechmoq;ingredients=masalliqlar;wholemeal=kepakli
+#Fitness and wellbeing|Fitnes va salomatlik
+>Leo sizni sport zaliga sudrab keldi.
+L:First we [warm up]. Then twenty push-ups.
+Y:Twenty?! Can we start with [stretching]?
+L:Come on, no pain, no gain!
+Y:After this I need a [massage]. And maybe a new body.
+exercise=jismoniy mashq;warm up=badan qizdirmoq;cool down=mashqdan keyin sovimoq;stretching=cho'zilish mashqlari;push-ups=yerdan ko'tarilish;sit-ups=press mashqi;pull-ups=turnikda tortilish;squats=o'tirib-turish;lift weights=tosh ko'tarmoq;skipping=arg'amchida sakrash;jogging=sekin yugurish;aerobics=aerobika;personal trainer=shaxsiy murabbiy;gym=sport zali;keep fit=qomatni saqlamoq;stamina=chidamlilik;strength=kuch;balance=muvozanat;massage=massaj;meditation=meditatsiya;deep breathing=chuqur nafas olish;sauna=sauna;therapy=terapiya;sleep well=yaxshi uxlamoq;reduce stress=stressni kamaytirmoq;muscle=mushak;sweat=terlamoq;out of breath=hansiragan;in good shape=yaxshi formada
+#Around town|Shahar bo'ylab
+>Uydan mehmon keldi: singlingiz! Shaharni ko'rsating.
+Sister:What is that beautiful building?
+Y:That's the [town hall]. And behind it is the old [castle].
+Sister:Can we go inside the [cathedral] too?
+Y:Of course. Then coffee by the [fountain].
+town hall=shahar hokimiyati;square=maydon;fountain=favvora;castle=qal'a;palace=saroy;cathedral=bosh cherkov;mosque=masjid;monument=yodgorlik;statue=haykal;museum=muzey;art gallery=san'at galereyasi;library=kutubxona;post office=pochta;bank=bank;police station=politsiya bo'limi;fire station=o't o'chirish bo'limi;hospital=kasalxona;office building=ofis binosi;skyscraper=osmono'par bino;factory=zavod;park=bog', park;bench=o'rindiq;zoo=hayvonot bog'i;nightclub=tungi klub;hotel=mehmonxona;street light=ko'cha chirog'i;market square=bozor maydoni;tower=minora;ruins=xarobalar
+#Shopping|Xarid
+>Chegirmalar kuni! Singlingiz to'xtamaydi.
+Sister:Look, fifty percent off! What a [bargain]!
+Y:You said that three shops ago. We're [on a budget].
+Sister:Just one more! Where can I [try it on]?
+Y:Over there. And please keep the [receipt].
+shop=do'kon;shopping centre=savdo markazi;department store=univermag;bakery=novvoyxona;butcher's=go'sht do'koni;greengrocer's=sabzavot do'koni;chemist's=dorixona;florist's=gul do'koni;jeweller's=zargarlik do'koni;pet shop=zoomagazin;launderette=kir yuvish xonasi;flea market=eski buyumlar bozori;bargain=arzon, foydali xarid;discount=chegirma;sale=chegirmali savdo;price tag=narx yorlig'i;overpriced=haddan tashqari qimmat;rip-off=shilish, o'g'irlik narx;cheap=arzon;expensive=qimmat;on a budget=byudjeti cheklangan;shop around=narx solishtirib yurmoq;try it on=kiyib ko'rmoq;refund=pulni qaytarish;exchange=almashtirmoq;receipt=chek;window shopping=vitrinalarni tomosha qilish;impulse buy=o'ylamay qilingan xarid
+#At the supermarket|Supermarketda
+>Kechki soat to'qqiz, muzlatkich bo'sh.
+Y:Can you grab a [trolley]? I'll get the milk.
+Sister:Which [aisle] is the pasta in?
+Y:Number four. Wow, look at the [queue]!
+Sister:Let's use the [self-checkout] then.
+trolley=xarid aravachasi;basket=savat;aisle=javonlar orasidagi yo'lak;shelf=tokcha;checkout=kassa;self-checkout=o'ziga xizmat kassasi;till=kassa apparati;conveyor belt=konveyer lentasi;cashier=kassir;customer=xaridor;queue=navbat;barcode=shtrix-kod;carrier bag=xarid paketi;shopping list=xaridlar ro'yxati;frozen food=muzlatilgan mahsulot;tinned food=konserva;fruit and vegetables=meva-sabzavot;toiletries=gigiyena vositalari;out of stock=sotuvda tugagan;special offer=maxsus taklif;opening hours=ish vaqti;entrance=kirish eshigi;exit=chiqish eshigi;escalator=eskalator;lift=lift;ground floor=birinchi (yer) qavat;fitting room=kiyinib ko'rish xonasi;loyalty card=doimiy mijoz kartasi;contactless payment=kontaktsiz to'lov
+#City life|Shahar hayoti
+>Tun. Tom shahardan ko'chish haqida o'ylayapti.
+T:I love this city, but the [traffic] is killing me.
+Y:True. But the [nightlife], the food, the people...
+T:And the [cost of living]?
+Y:Okay, you win. Still, I like the [fast-paced] life. For now.
+traffic=yo'l harakati;crowded=gavjum;overcrowding=aholi zichligi;noisy=shovqinli;lively=jonli, qaynoq;nightlife=tungi hayot;cosmopolitan=ko'p millatli;fast-paced=shiddatli;peaceful=osoyishta;cost of living=yashash xarajatlari;crime rate=jinoyat darajasi;public transport=jamoat transporti;infrastructure=infratuzilma;green space=yashil hudud;slum=kambag'al mahalla;residential area=turar-joy hududi;industrial area=sanoat hududi;outskirts=shahar cheti;commute=ishga qatnamoq;commuter=ishga qatnovchi;inhabitant=aholi vakili;opportunity=imkoniyat;job market=mehnat bozori;facilities=qulayliklar;litter=ko'chadagi axlat;vibrant=jo'shqin;settle down=muqim o'rnashmoq
+#Technology|Texnologiya
+>Telefon suvga tushdi.
+Y:My phone fell in the sink. I can't [charge] it!
+M:Did you [back up] your photos?
+Y:No... And I forgot my cloud [password].
+M:Put it in rice. And use my [tablet] tonight.
+smartphone=smartfon;tablet=planshet;charger=zaryadlagich;charge=zaryadlamoq;battery=batareya;screen=ekran;mouse=kompyuter sichqonchasi;speaker=kolonka;wireless=simsiz;socket=rozetka;cable=kabel;password=parol;username=foydalanuvchi nomi;log in=tizimga kirmoq;log out=tizimdan chiqmoq;download=yuklab olmoq;upload=yuklab qo'ymoq;back up=zaxira nusxasini olmoq;click=bosmoq;scroll=sahifani surmoq;search=qidirmoq;website=veb-sayt;app=ilova;update=yangilamoq;crash=qotib, ishdan chiqmoq;virus=virus;file=fayl;smartwatch=aqlli soat;drone=dron
+#Technology and the future|Kelajak texnologiyasi
+>Tom bilan startap g'oyasi.
+T:Our idea has to be [cutting-edge]!
+Y:Sure, but will it [have an impact on] real people?
+T:In the [long run], yes. Think big!
+Y:Okay. My [prediction]: in five years everyone will use it.
+cutting-edge=eng ilg'or;state-of-the-art=eng zamonaviy;innovation=innovatsiya;breakthrough=katta yutuq, burilish;invention=ixtiro;prediction=bashorat;have an impact on=ta'sir ko'rsatmoq;long run=uzoq kelajak;digital age=raqamli asr;out of date=eskirgan;obsolete=iste'moldan chiqqan;latest model=eng so'nggi model;future-proof=kelajakka mo'ljallangan;light years ahead=ancha oldinda;only time will tell=vaqt ko'rsatadi;a matter of time=vaqt masalasi;artificial intelligence=sun'iy intellekt;robot=robot;virtual reality=virtual reallik;self-driving car=haydovchisiz mashina;technophobe=texnologiyadan qo'rquvchi;tech-savvy=texnologiyani yaxshi biladigan;computer literate=kompyuter savodli;revolution=inqilob;progress=taraqqiyot;transform=tubdan o'zgartirmoq
+#Science|Fan
+>78-kun. Startapingiz fan ko'rgazmasida birinchi o'rin oldi!
+Judge:Tell us about your [experiment].
+Y:We tested our [hypothesis] for three months in our kitchen.
+Judge:In a kitchen, not in a [laboratory]? Impressive!
+Y:78 days ago I came here with one suitcase. These are the [results].
+experiment=tajriba;hypothesis=gipoteza;theory=nazariya;results=natijalar;laboratory=laboratoriya;scientist=olim;microscope=mikroskop;test tube=probirka;magnet=magnit;prism=prizma;telescope=teleskop;safety goggles=himoya ko'zoynagi;formula=formula;element=element;atom=atom;cell=hujayra;chemical=kimyoviy modda;gas=gaz;liquid=suyuqlik;solid=qattiq jism;gravity=tortishish kuchi;electricity=elektr;circuit=elektr zanjir;measure=o'lchamoq;observe=kuzatmoq;dissolve=erimoq;evaporate=bug'lanmoq;freeze=muzlamoq;expand=kengaymoq;gene=gen;evolution=evolyutsiya

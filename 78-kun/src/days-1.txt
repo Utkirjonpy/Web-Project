@@ -1,0 +1,189 @@
+#Countries and people|Davlatlar va millatlar
+>Yangi shahardagi birinchi kun. Kvartiradosh bilan tanishuv.
+M:Hi! I'm Maya, your flatmate. So, which [country] are you from?
+Y:I'm from [Uzbekistan]. And you?
+M:My mum is from Japan and my dad is [Brazilian].
+M:Wow, so what [language] do you speak at home?
+country=davlat;Uzbekistan=O'zbekiston;nationality=millat;language=til;border=chegara;capital=poytaxt;Germany=Germaniya;German=nemis;France=Fransiya;French=fransuz;Spain=Ispaniya;Spanish=ispan;Japan=Yaponiya;Japanese=yapon;China=Xitoy;Chinese=xitoylik;Brazil=Braziliya;Brazilian=braziliyalik;Egypt=Misr;Greece=Gretsiya;Greek=grek;Turkey=Turkiya;Turkish=turk;Russia=Rossiya;Poland=Polsha;Polish=polyak;South Korea=Janubiy Koreya;the Netherlands=Niderlandiya
+#Numbers|Sonlar
+>Eshik kodi, qavat, kvartira raqami. Hammasi sonlarda.
+R:Your flat is on the [third] floor.
+Y:And what is the door code?
+R:Four, seven, [nine], zero. Write it down!
+R:One more thing: you pay [half] of the electricity bill.
+number=son;zero=nol;nine=to'qqiz;eleven=o'n bir;twelve=o'n ikki;thirteen=o'n uch;fifteen=o'n besh;twenty=yigirma;thirty=o'ttiz;forty=qirq;fifty=ellik;ninety=to'qson;hundred=yuz;thousand=ming;million=million;billion=milliard;first=birinchi;second=ikkinchi;third=uchinchi;fifth=beshinchi;ninth=to'qqizinchi;twelfth=o'n ikkinchi;twentieth=yigirmanchi;half=yarim;quarter=chorak;percent=foiz;fraction=kasr;decimal=o'nli kasr
+#Time|Vaqt va taqvim
+>Maya umumiy taqvimni ko'rsatadi.
+M:The bins go out [twice] a week, on Monday and Thursday.
+Y:And how [often] do we clean the kitchen?
+M:Every [weekend]. Well... in theory.
+M:My birthday is in [February], so save the date!
+calendar=taqvim;minute=daqiqa;hour=soat;week=hafta;weekend=dam olish kunlari;month=oy;century=asr;decade=o'n yillik;fortnight=ikki hafta;morning=ertalab;afternoon=tushdan keyin;evening=kechqurun;midnight=yarim tun;Tuesday=seshanba;Wednesday=chorshanba;Thursday=payshanba;February=fevral;August=avgust;spring=bahor;summer=yoz;autumn=kuz;winter=qish;always=doim;often=tez-tez;sometimes=ba'zan;rarely=kamdan-kam;never=hech qachon;twice=ikki marta;daily=har kuni
+#Daily routine|Kundalik tartib
+>Birinchi ish haftasi oldidan rejani tuzib olish kerak.
+M:What time do you [get up]?
+Y:At seven. I [take a shower] and make coffee.
+M:Nice. I always [miss the bus], so please knock on my door.
+Y:Deal. But I [go to bed] early, so no loud music!
+wake up=uyg'onmoq;get up=o'rnidan turmoq;take a shower=dush qabul qilmoq;brush your teeth=tish yuvmoq;get dressed=kiyinmoq;have breakfast=nonushta qilmoq;make lunch=tushlik tayyorlamoq;leave home=uydan chiqmoq;catch the bus=avtobusga ulgurmoq;miss the bus=avtobusga kech qolmoq;start work=ishni boshlamoq;take a break=tanaffus qilmoq;finish work=ishni tugatmoq;go home=uyga qaytmoq;buy groceries=oziq-ovqat xarid qilmoq;cook dinner=kechki ovqat pishirmoq;wash the dishes=idish yuvmoq;check your email=pochtani tekshirmoq;walk the dog=itni aylantirmoq;feed the cat=mushukni ovqatlantirmoq;do homework=uy vazifasini qilmoq;call a friend=do'stga qo'ng'iroq qilmoq;set the alarm=budilnik qo'ymoq;go to bed=yotishga ketmoq;fall asleep=uxlab qolmoq
+#Describing things|Narsalarni tasvirlash
+>Chamadoningiz aeroportda yo'qolgan. Uni tasvirlab bering.
+Airport:Hello! Can you describe your suitcase?
+Y:It's quite [heavy] and dark green.
+Airport:Is it [leather] or plastic?
+Y:Plastic. And the handle is [broken].
+big=katta;small=kichik;heavy=og'ir;light=yengil;empty=bo'sh;full=to'la;wide=keng;narrow=tor;deep=chuqur;shallow=sayoz;thick=qalin;thin=yupqa;soft=yumshoq;hard=qattiq;clean=toza;dirty=iflos;sharp=o'tkir;broken=singan;loud=baland ovozli;quiet=sokin;purple=binafsharang;grey=kulrang;navy blue=to'q ko'k;leather=charm;wood=yog'och;wool=jun;silk=ipak;cotton=paxta;paper=qog'oz
+#Opinions|Fikr bildirish
+>Leo sizni shahar aylanishga olib chiqdi va hammasini so'rayapti.
+L:So, how was the street food?
+Y:The noodles were [delicious]!
+L:And the museum?
+Y:Honestly? A bit [boring]. But the view from the bridge was [breathtaking].
+amazing=ajoyib;brilliant=zo'r;delicious=mazali;boring=zerikarli;exciting=hayajonli;breathtaking=nafasni qaytaradigan darajada go'zal;stunning=lol qoldiradigan;pleasant=yoqimli;lovely=yoqimtoy;useful=foydali;useless=befoyda;important=muhim;interesting=qiziqarli;strange=g'alati;confusing=chalkash;annoying=asabga tegadigan;disappointing=hafsalani pir qiladigan;awful=juda yomon;disgusting=jirkanch;frightening=qo'rqinchli;shocking=larzaga soladigan;tiring=charchatadigan;relaxing=orom beradigan;outstanding=a'lo darajadagi;mediocre=o'rtamiyona;unique=noyob;old-fashioned=eskicha
+#Contact details|Aloqa va yozishma
+>Leo sizga ish topishda yordam beradi. Avval aloqa ma'lumotlari.
+L:Send me your [email address] and I'll forward it to my boss.
+Y:Sure. Should I put my CV as an [attachment]?
+L:Yes. And check your [spam] folder, their replies go there.
+Y:Got it. I'll [reply] as soon as they write.
+first name=ism;surname=familiya;phone number=telefon raqami;email address=elektron pochta manzili;address=manzil;street=ko'cha;postcode=pochta indeksi;signature=imzo;business card=tashrif qog'ozi;letter=xat;envelope=konvert;stamp=pochta markasi;text message=SMS xabar;phone call=telefon qo'ng'irog'i;attachment=ilova qilingan fayl;subject=xat mavzusi;draft=qoralama;inbox=kiruvchi xatlar;spam=keraksiz xatlar;reply=javob bermoq;forward=boshqaga yo'naltirmoq;delete=o'chirib tashlamoq;send=yubormoq;print=chop etmoq;social media=ijtimoiy tarmoqlar;introduce yourself=o'zini tanishtirmoq
+#Everyday idioms|Kundalik iboralar
+>Inglizlar aytgan gap doim ham so'zma-so'z ma'noda bo'lmaydi.
+M:You look pale. Are you feeling [under the weather]?
+Y:No, I have an interview tomorrow and I'm getting [cold feet].
+M:Come on, you'll be great. Do you want me to [lend a hand]?
+Y:Yes please. But don't [let the cat out of the bag] to Mrs. Reed!
+under the weather=tobi qochgan;cold feet=so'nggi daqiqadagi qo'rquv;lend a hand=yordam qo'lini cho'zmoq;let the cat out of the bag=sirni ochib qo'ymoq;hit the nail on the head=ayni nuqtasiga urmoq;heart of gold=oltin yurak;head over heels=telbalarcha sevib qolgan;a pain in the neck=boshog'riq odam yoki ish;pull someone's leg=birovni laqillatmoq;cut corners=ishni chala qilib tejamoq;face the music=oqibatiga javob bermoq;on the ball=hushyor va chaqqon;over the top=haddan ortiq;sit on the fence=bir qarorga kelmay turmoq;keep an eye on=ko'z-quloq bo'lib turmoq;let your hair down=yayrab dam olmoq;against the clock=vaqt bilan poyga qilib;a pinch of salt=shubha bilan qabul qilish;break the ice=muzni eritmoq, suhbat boshlamoq;a piece of cake=juda oson ish;once in a blue moon=juda kamdan-kam;teacher's pet=o'qituvchining erkatoyi
+#Around the house|Uy ichida
+>Xonangiz bo'm-bo'sh. Nima kerakligini Mayadan so'rang.
+Y:My room is empty. Is there a spare [mattress]?
+M:Yes, it's in the [attic], next to the old sofa.
+Y:Great. And can I put a [bookcase] in the hallway?
+M:Sure, just don't block the [stairs].
+living room=mehmonxona;bedroom=yotoqxona;bathroom=hammom;kitchen=oshxona;hallway=dahliz;attic=chordoq;basement=yerto'la;garage=garaj;roof=tom;wall=devor;floor=pol;ceiling=shift;stairs=zinapoya;balcony=balkon;armchair=kreslo;sofa=divan;desk=yozuv stoli;bookcase=kitob javoni;wardrobe=kiyim shkafi;chest of drawers=komod;mattress=matras;pillow=yostiq;blanket=adyol;curtain=parda;mirror=oyna (ko'zgu);rug=gilamcha;fridge=muzlatkich;oven=duxovka;sink=rakovina;bathtub=vanna
+#Kitchen and bathroom things|Oshxona va hammom buyumlari
+>Birinchi marta o'zingiz ovqat pishiryapsiz.
+Y:Maya, where is the [corkscrew]? And the big pan?
+M:Second drawer. The [frying pan] is under the sink.
+Y:This [knife] doesn't cut anything.
+M:I know. Also, we need more [soap] in the bathroom.
+knife=pichoq;fork=sanchqi;spoon=qoshiq;plate=likop;bowl=kosa;mug=krujka;kettle=choynak (qaynatgich);saucepan=kastryul;frying pan=tova;chopping board=oshtaxta;grater=qirg'ich;peeler=po'st archgich;ladle=cho'mich;whisk=ko'pirtirgich;sieve=elak;rolling pin=o'qlov;tin opener=konserva ochqich;corkscrew=tiqin ochqich;scales=tarozi;toaster=toster;scissors=qaychi;soap=sovun;shampoo=shampun;toothbrush=tish cho'tkasi;toothpaste=tish pastasi;razor=ustara;towel=sochiq;toilet paper=hojatxona qog'ozi;sponge=gubka
+#Chores|Uy yumushlari
+>Dushanba. Navbatchilik jadvali osildi.
+M:Your turn to [take out the rubbish] today.
+Y:Okay, and you [do the laundry]?
+M:Yes. But our [vacuum cleaner] is broken again.
+Y:Then I'll use a [broom]. Old school.
+chores=uy yumushlari;take out the rubbish=axlatni chiqarmoq;do the laundry=kir yuvmoq;make the bed=o'rinni yig'ishtirmoq;tidy up=tartibga keltirmoq;sweep the floor=pol supurmoq;mop the floor=pol artmoq;dust the shelves=tokchalar changini artmoq;set the table=dasturxon tuzamoq;clear the table=dasturxonni yig'ishtirmoq;iron a shirt=ko'ylak dazmollamoq;fold clothes=kiyim taxlamoq;hang out the washing=kir yoymoq;water the plants=o'simliklarni sug'ormoq;vacuum cleaner=changyutgich;washing machine=kir yuvish mashinasi;broom=supurgi;dustpan=xokandoz;mop=shvabra;bucket=chelak;rubber gloves=rezina qo'lqop;bleach=oqartirgich;bin bag=axlat xaltasi;ironing board=dazmol taxtasi;stain=dog';spotless=top-toza
+#Tools and gardening|Asboblar va bog'
+>Tokcha osish kerak. Uy bekasi yordamga keldi.
+R:You want to put up a shelf? Take my [drill].
+Y:Thank you! Do you have some [screws] too?
+R:In the box. And measure twice with the [tape measure].
+R:When you finish, please [mow the lawn]. Fair trade!
+hammer=bolg'a;nail=mix;screwdriver=otvyortka;screws=shuruplar;drill=drel;saw=arra;pliers=ombir;spanner=gayka kaliti;tape measure=ruletka;ladder=narvon;toolbox=asboblar qutisi;paintbrush=bo'yoq cho'tkasi;glue=yelim;wheelbarrow=zambilg'altak;spade=belkurak;rake=xaskash;hose=shlang;watering can=sug'orish idishi;flowerpot=gultuvak;greenhouse=issiqxona;seeds=urug'lar;weeds=begona o'tlar;soil=tuproq;mow the lawn=maysa o'rmoq;plant=ekmoq;dig=qazimoq;fix=tuzatmoq;decorate=bezatmoq
+#Moving and renting|Ko'chish va ijara
+>Shartnomani imzolashdan oldin savollar bering.
+R:The [rent] is due on the first of every month.
+Y:And how much is the [deposit]?
+R:One month. You get it back when you [move out].
+Y:Is the flat [furnished]? Because my room has only a lamp...
+rent=ijara haqi;deposit=garov puli;landlord=uy egasi (erkak);tenant=ijarachi;lease=ijara shartnomasi;move in=ko'chib kirmoq;move out=ko'chib ketmoq;pack=yig'ishtirib joylamoq;unpack=yukni bo'shatmoq;furnished=mebelli;unfurnished=mebelsiz;flatmate=kvartiradosh;estate agent=ko'chmas mulk agenti;block of flats=ko'p qavatli uy;cottage=dala hovli;detached house=alohida uy;studio flat=bir xonali studiya;neighbour=qo'shni;neighbourhood=mahalla;bills=to'lovlar;heating=isitish tizimi;removal van=ko'chish furgoni;cardboard box=karton quti;keys=kalitlar;view=manzara;city centre=shahar markazi;suburb=shahar chekkasi
+#The body|Tana a'zolari
+>Yoga darsi. Ko'rsatmalarni tushunish uchun so'zlar kerak.
+Coach:Stand up straight and bend your [knees].
+Coach:Now put your hands on your [hips] and breathe.
+Y:Is it normal that my [back] hurts?
+Coach:Very normal. Don't forget to [breathe]!
+head=bosh;forehead=peshona;eyebrow=qosh;eyelashes=kipriklar;ear=quloq;nose=burun;cheek=yonoq;lips=lablar;tooth=tish;tongue=til (a'zo);chin=iyak;neck=bo'yin;shoulder=yelka;chest=ko'krak qafasi;back=orqa;stomach=qorin;elbow=tirsak;wrist=bilak bo'g'imi;finger=qo'l barmog'i;thumb=bosh barmoq;hips=sonning yuqori qismi;knees=tizzalar;ankle=to'piq;heel=tovon;toe=oyoq barmog'i;breathe=nafas olmoq;sneeze=aksirmoq;yawn=esnamoq;blush=yuzi qizarmoq;frown=qovoq solmoq
+#Clothes|Kiyim-kechak
+>Ertaga suhbat. Leo bilan kiyim tanlayapsiz.
+L:Don't wear that [hoodie]. You need something smart.
+Y:I have a white [shirt] but one button is missing.
+L:And does that jacket [fit] you?
+Y:The [sleeves] are a bit long, but nobody will notice.
+shirt=ko'ylak;blouse=bluzka;dress=ayollar ko'ylagi;skirt=yubka;trousers=shim;jeans=jinsi shim;shorts=shorti;suit=kostyum-shim;tie=galstuk;jacket=kurtka;coat=palto;raincoat=yomg'irpo'sh;hoodie=kapyushonli kofta;sweater=sviter;socks=paypoqlar;tights=kolgotka;pyjamas=pijama;underwear=ichki kiyim;uniform=forma;collar=yoqa;sleeves=yenglar;pocket=cho'ntak;button=tugma;zip=zanjir (molniya);striped=yo'l-yo'l;checked=katakli;plain=bir xil rangli, gulsiz;put on=kiyib olmoq;take off=yechmoq;fit=o'lchami to'g'ri kelmoq
+#Accessories and beauty|Aksessuarlar va parvarish
+>Aeroport chamadoningizni topdi! Ichini tekshiring.
+Airport:Can you tell us what is inside?
+Y:Black [boots], a wool scarf and an old [umbrella].
+Airport:Any valuable things?
+Y:Yes, my grandfather's [watch]. Please say it's there!
+watch=qo'l soati;umbrella=soyabon;glasses=ko'zoynak;sunglasses=quyosh ko'zoynagi;scarf=sharf;gloves=qo'lqop;hat=shlyapa;cap=kepka;belt=kamar;wallet=hamyon;handbag=ayollar sumkasi;backpack=ryukzak;ring=uzuk;necklace=marjon;bracelet=bilaguzuk;earrings=sirg'alar;boots=etik;trainers=krossovka;sandals=sandal;high heels=baland poshnali tufli;slippers=uy shippagi;shoelaces=poyabzal bog'ichi;perfume=atir;lipstick=lab bo'yog'i;make-up=pardoz;comb=taroq;hairdryer=fen;nail polish=tirnoq laki;jewellery=taqinchoqlar
+#Appearance|Tashqi ko'rinish
+>Suhbatga boryapsiz. Lekin Tomni qanday tanib olasiz?
+Y:How will I recognise you at the café?
+T:I'm [tall], with short dark hair and a [beard].
+Y:Okay. Glasses?
+T:No, but I have a lot of [freckles]. You can't miss me!
+tall=baland bo'yli;short=past bo'yli;medium height=o'rta bo'yli;slim=xushqomat;muscular=mushakdor;young=yosh;middle-aged=o'rta yoshli;elderly=keksa;handsome=kelishgan;good-looking=ko'rkam;attractive=jozibali;curly hair=jingalak soch;straight hair=silliq soch;wavy hair=to'lqinsimon soch;blond hair=sariq soch;ponytail=dumcha qilingan soch;plait=o'rilgan soch;fringe=chyolka;bald=kal;beard=soqol;moustache=mo'ylov;freckles=sepkil;dimples=yuzdagi kulgichlar;wrinkles=ajinlar;scar=chandiq;tattoo=tatuirovka;elegant=nafis;casual=oddiy, kundalik uslubda
+#Personality|Xarakter
+>Suhbatdagi eng mashhur savol: o'zingiz haqingizda ayting.
+T:Describe yourself in three words.
+Y:I'm [reliable], curious and a bit [stubborn].
+T:Ha, honest! Are you [patient] with difficult customers?
+Y:Yes. I grew up with three brothers.
+friendly=samimiy;kind=mehribon;honest=halol;reliable=ishonchli;patient=sabrli;impatient=betoqat;polite=xushmuomala;rude=qo'pol;shy=uyatchan;outgoing=kirishimli;confident=o'ziga ishongan;ambitious=intiluvchan;hard-working=mehnatkash;lazy=dangasa;generous=saxiy;mean=ziqna;selfish=xudbin;caring=g'amxo'r;stubborn=qaysar;moody=kayfiyati tez o'zgaruvchan;easy-going=bamaylixotir;serious=jiddiy;funny=kulgili;clever=aqlli;silly=bema'ni;brave=jasur;arrogant=manman;talented=iste'dodli;thoughtful=mulohazali
+#Feelings|His-tuyg'ular
+>Suhbatdan keyin javobni kutyapsiz.
+M:So?? How do you feel?
+Y:[Nervous]. They said they would call today.
+M:Don't be so [anxious]. Oh! Your phone!
+Y:I got the job! I'm so [thrilled]!
+happy=baxtli;sad=xafa;angry=jahli chiqqan;furious=g'azablangan;nervous=asabiy, hayajonda;anxious=xavotirli;scared=qo'rqqan;terrified=dahshatga tushgan;worried=tashvishlangan;stressed=stressdagi;calm=xotirjam;relaxed=yengil tortgan;excited=intiq, hayajonlangan;thrilled=boshi osmonga yetgan;proud=faxrlangan;grateful=minnatdor;jealous=rashkchi;lonely=yolg'iz;bored=zerikkan;tired=charchagan;exhausted=holdan toygan;confused=sarosimadagi;surprised=hayron qolgan;disappointed=hafsalasi pir bo'lgan;embarrassed=izza bo'lgan;curious=qiziquvchan;hopeful=umidvor;homesick=uyini sog'ingan
+#Family tree|Oila shajarasi
+>Uydan videoqo'ng'iroq. Maya hammani bilishni xohlaydi.
+M:Who is the little girl waving at us?
+Y:My [niece], my sister's daughter.
+M:And the man with the big smile?
+Y:My [uncle]. He's my mum's [brother].
+parents=ota-ona;mother=ona;father=ota;son=o'g'il;daughter=qiz farzand;brother=aka yoki uka;sister=opa yoki singil;siblings=aka-uka, opa-singillar;twins=egizaklar;grandmother=buvi;grandfather=bobo;grandchildren=nevaralar;uncle=amaki yoki tog'a;aunt=xola yoki amma;cousin=amakivachcha, xolavachcha;nephew=jiyan (o'g'il);niece=jiyan (qiz);husband=er;wife=xotin;mother-in-law=qaynona;son-in-law=kuyov;daughter-in-law=kelin;stepfather=o'gay ota;relatives=qarindoshlar;only child=yolg'iz farzand;toddler=kichkintoy;teenager=o'smir;adult=katta yoshli
+#Relationships|Munosabatlar
+>Leo sevib qolgan ko'rinadi.
+L:I [bump into] Anna everywhere these days!
+Y:Do you two [get on well]?
+L:We [have a lot in common]. But she just broke up with someone.
+Y:Take it slow. Just [hang out] as friends first.
+get on well=yaxshi chiqishmoq;fall out=urishib qolmoq;make up=yarashib olmoq;break up=ajralishmoq;fall in love=sevib qolmoq;bump into=tasodifan uchratib qolmoq;hang out=birga vaqt o'tkazmoq;have a lot in common=umumiy tomonlari ko'p bo'lmoq;drift apart=asta-sekin uzoqlashmoq;look up to=havas bilan qaramoq;look after=qarab turmoq;take after=kimgadir tortmoq;grow up=ulg'aymoq;bring up=tarbiyalab voyaga yetkazmoq;stick up for=yonini olmoq;let down=umidini oqlamaslik;rely on=suyanmoq, ishonmoq;keep in touch=aloqani uzmaslik;see eye to eye=fikri bir joydan chiqmoq;close friend=yaqin do'st;acquaintance=tanish;trust=ishonch;argument=janjal, bahs;wedding=to'y;engaged=unashtirilgan
+#Babies and toys|Chaqaloq va o'yinchoqlar
+>Qo'shni bir soatga chaqalog'iga qarab turishni so'radi.
+Neighbour:The baby is in the [cot]. She'll sleep for an hour.
+Y:And if she cries?
+Neighbour:Give her the [dummy], and her teddy bear.
+Y:Got it. Where do you keep the [nappies]? Just in case...
+cot=bolalar karavoti;pram=bolalar aravachasi;high chair=bolalar stulchasi;nappies=tagliklar;dummy=so'rg'ich;baby bottle=bolalar shishachasi;bib=ko'krakcha;potty=tuvak;baby wipes=nam salfetkalar;teddy bear=ayiqcha o'yinchoq;doll=qo'g'irchoq;toy car=o'yinchoq mashina;building blocks=kubiklar;jigsaw puzzle=pazl;board game=stol o'yini;ball=koptok;balloon=havo shari;kite=varrak;swing=arg'imchoq;slide=sirpanchiq;sandpit=qumloq;skipping rope=arg'amchi;spinning top=pildiroq;puppet=qo'lga kiyiladigan qo'g'irchoq;marbles=shisha sharchalar;lullaby=alla
+#Education|Ta'lim
+>Kechki kursga yozilish uchun universitetga bordingiz.
+Clerk:Which [subject] are you interested in?
+Y:[Economics]. Is there an entrance exam?
+Clerk:No, only an [essay] of 500 words.
+Y:Perfect. And does the [library] open on Sundays?
+subject=fan;school=maktab;university=universitet;classroom=sinfxona;library=kutubxona;lecture=ma'ruza;essay=insho;textbook=darslik;exercise book=daftar;timetable=dars jadvali;exam=imtihon;grade=baho;pass=imtihondan o'tmoq;fail=imtihondan yiqilmoq;graduate=o'qishni bitirmoq;degree=ilmiy daraja;head teacher=maktab direktori;pupil=o'quvchi;maths=matematika;history=tarix;geography=geografiya;chemistry=kimyo;physics=fizika;biology=biologiya;economics=iqtisodiyot;law=huquqshunoslik;engineering=muhandislik;art=san'at
+#Studying|O'qish jarayoni
+>Birinchi topshiriq muddati yaqinlashdi.
+Y:I have to [meet the deadline] on Friday and I have nothing!
+M:Start with a [first draft]. It can be terrible.
+Y:And if I fail?
+M:You can [resit] it. But you won't. Now [take notes]!
+meet the deadline=muddatga ulgurmoq;miss the deadline=muddatni o'tkazib yubormoq;first draft=birinchi qoralama;take notes=konspekt qilmoq;revise=qayta takrorlamoq;resit=qayta topshirmoq;enrol=kursga yozilmoq;attend=qatnashmoq;drop out=o'qishni tashlab ketmoq;hand in=topshiriqni topshirmoq;look up=lug'atdan qidirmoq;learn by heart=yod olmoq;catch up=yetib olmoq;fall behind=orqada qolmoq;gap year=o'qishdan bir yillik tanaffus;feedback=fikr-mulohaza;research=tadqiqot;term=chorak, o'quv davri;scholarship=stipendiya;tuition fees=kontrakt puli;assignment=topshiriq;conclusion=xulosa;evidence=dalil;compare=solishtirmoq;pass with flying colours=a'lo darajada topshirmoq
+#Speaking a language|Chet tilida gapirish
+>Ishda hamma juda tez gapiradi.
+T:Your English is really good! Almost no [accent].
+Y:Thanks, but my [grammar] is a bit rusty.
+T:Are you kidding? You're nearly [fluent].
+Y:I just try to talk to [native speakers] every day.
+fluent=ravon gapiradigan;accent=aksent;grammar=grammatika;vocabulary=so'z boyligi;pronunciation=talaffuz;spelling=imlo;native speakers=til egalari;mother tongue=ona tili;bilingual=ikki tilli;beginner=boshlang'ich o'rganuvchi;advanced=yuqori darajadagi;translate=tarjima qilmoq;interpreter=og'zaki tarjimon;dictionary=lug'at;phrase=ibora;sentence=gap;meaning=ma'no;slang=jargon;dialect=sheva;language barrier=til to'sig'i;mispronounce=noto'g'ri talaffuz qilmoq;pick up=yo'l-yo'lakay o'rganib olmoq;rusty=esdan chiqqan;get by=amal-taqal eplamoq;make yourself understood=gapini tushuntira olmoq;body language=imo-ishora tili
+#Rumours and beliefs|Mish-mish va irimlar
+>Ofisda g'iybat tarqaldi.
+T:There's a [rumour] that the café on the corner is closing.
+Y:Really? I hope it's just [gossip].
+T:I have [serious doubts] about it too.
+Y:[Touch wood]! I can't live without that coffee.
+rumour=mish-mish;gossip=g'iybat;secret=sir;promise=va'da;lie=yolg'on;white lie=bezarar yolg'on;hint=shama;serious doubts=jiddiy shubhalar;believe=ishonmoq;superstition=irim;good luck charm=tumor;omen=alomat;beginner's luck=yangi boshlovchining omadi;make a wish=tilak tilamoq;touch wood=ko'z tegmasin;coincidence=tasodif;destiny=taqdir;fairy tale=ertak;myth=afsona;legend=rivoyat;ghost=arvoh;fortune teller=folbin;religion=din;faith=e'tiqod;opinion=fikr;tell the truth=rostini aytmoq;keep a secret=sir saqlamoq
+#Crime and law|Jinoyat va qonun
+>Velosipedingizni o'g'irlab ketishdi! Politsiyadasiz.
+Officer:So, you want to [report] a theft?
+Y:Yes. Someone stole my bike. The [thief] cut the lock.
+Officer:Was there a [witness]?
+Y:The baker saw everything. And there's a [security camera]!
+thief=o'g'ri;theft=o'g'irlik;burglar=uy o'g'risi;robbery=bosqinchilik;pickpocket=kissavur;fraud=firibgarlik;bribery=poraxo'rlik;vandalism=mulkka zarar yetkazish;hacking=xakerlik;smuggling=kontrabanda;speeding=tezlikni oshirish;victim=jabrlanuvchi;witness=guvoh;suspect=gumonlanuvchi;report=xabar bermoq, ariza bermoq;arrest=hibsga olmoq;police station=politsiya bo'limi;security camera=kuzatuv kamerasi;court=sud;judge=sudya;lawyer=advokat;jury=maslahatchilar hay'ati;guilty=aybdor;innocent=aybsiz;fine=jarima;prison=qamoqxona;sentence=hukm;break the law=qonunni buzmoq

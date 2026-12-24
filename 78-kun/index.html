@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>78 kun</title>
+<meta name="claude:search" content="A story-driven English vocabulary game for Uzbek speakers. You move to a new city with one suitcase and live through 78 days, each a topic such as housing, work, travel or science, with about 2,200 words. Players learn in short morning, day and evening shifts, chat with flatmates and colleagues, earn money to furnish an illustrated room, and dodge wrong words in a taxi driving game. Bold cherry, pink and yellow look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..125,600..900&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Olcha rangli xona, pushti sahifa, sariq — faqat asosiy harakat uchun */
+:root{color-scheme:light dark;--bg:light-dark(#ffe9ed,#22060f);--ink:light-dark(#3a0719,#ffe9ed);--mute:light-dark(#7a3a50,#d9a3b3);--card:light-dark(#fff,#3a0d1d);--line:light-dark(#f3bfca,#5e1c33);--cherry:#8a1538;--sun:#ffdf3d;--ok:light-dark(#0b6b4f,#6fe3bb);--no:light-dark(#b3122c,#ff9aa8);--hd:Anybody,'Arial Black',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:1.08;text-wrap:balance}h2{font-size:30px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 6px var(--cherry)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.btn{border-radius:10px;padding:11px 20px;font-weight:800;background:var(--card);border:2px solid var(--line)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:#3a0719}
+.btn:disabled{opacity:.5;cursor:default}
+input{border:2px solid var(--line);background:var(--card);border-radius:10px;padding:11px 14px;width:100%;min-height:48px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--cherry);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;padding-block:8px}
+.logo{font:900 24px/1 var(--hd);font-stretch:125%;padding:0;color:var(--sun)}
+nav{display:flex;flex:1}nav button{padding:4px 11px;font-weight:600;border-radius:8px}nav button[aria-current=true]{background:#fff;color:var(--cherry)}
+.me{display:flex;align-items:center;gap:14px;font-weight:800}
+.me button{padding:0 6px;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){nav{order:3;flex:1 1 100%;justify-content:space-between}nav button{padding:4px 7px;font-size:15px}.me{margin-left:auto;gap:8px;font-size:15px}.me button{padding:0}}
+</style>
+<header><div class="wrap">
+<button class="logo" data-go="uy" aria-label="78 kun, bosh sahifa">78 kun</button>
+<nav aria-label="Bo'limlar"><button data-go="uy">Uy</button><button data-go="kunlar">Kunlar</button><button data-go="taksi">Taksi</button><button data-go="takror">Takror</button><button data-go="lugat">Lug'at</button></nav>
+<div class="me"><span id="money" aria-label="Pul">$0</span><span id="streak"></span><button id="snd" aria-pressed="true">Ovoz bor</button></div>
+</div></header>
+
+<main>
+<style>
+#uy .hero{background:var(--cherry);color:#fff}
+.hero .in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:stretch}
+#room{display:block;width:100%;height:auto;align-self:end}
+.today{padding:26px 22px 28px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.today h1{font-size:clamp(30px,3.6vw,44px);font-stretch:110%}
+.today p{max-width:44ch}
+.shifts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.shifts button{background:#6d0f2b;border-radius:10px;padding:8px 6px;font-weight:600;font-size:15px;line-height:1.25;min-height:58px}
+.shifts button b{display:block;font-size:14px;font-weight:600;color:#ffc4d0}
+.shifts .done{background:#fff;color:var(--cherry)}.shifts .done b{color:var(--cherry)}
+.shifts .next{box-shadow:inset 0 0 0 3px var(--sun)}
+.sec{padding-block:36px 8px}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
+.shop button{background:var(--card);border-radius:12px;padding:12px 10px;text-align:left;font-weight:800;display:grid;gap:2px;border:2px solid transparent}
+.shop button span{font-weight:600;color:var(--mute);font-size:15px}
+.shop .can{border-color:var(--sun)}.shop .own{background:none;border-color:var(--line)}
+.shop svg{height:64px;width:100%}
+.save{padding-block:30px 50px;color:var(--mute);font-size:15px}.save summary{cursor:pointer;font-weight:800;min-height:44px}.save .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.save input{flex:1 1 240px;width:auto}
+@media(max-width:780px){.hero .in{grid-template-columns:minmax(0,1fr)}.today{padding-top:18px}}
+</style>
+<section id="uy" class="view">
+<div class="hero"><div class="in">
+<svg id="room" viewBox="0 0 800 500" role="img" aria-label="Sizning xonangiz"></svg>
+<div class="today"><h1 id="tTitle"></h1><p id="tScene"></p><div class="shifts" id="tShifts"></div><button class="btn sun" id="tGo"></button></div>
+</div></div>
+<div class="wrap sec"><h2>Xonani jihozlang</h2><p>To'g'ri javoblardan topgan pulingizga sotib oling, buyum darhol xonada paydo bo'ladi.</p><div class="shop" id="shop"></div></div>
+<div class="wrap save"><details><summary>Natijani boshqa qurilmaga ko'chirish</summary><p>Natijangiz faqat shu brauzerda saqlanadi. Kodni nusxalab, boshqa qurilmada shu yerga qo'ying.</p><div class="row"><button class="btn" id="cpy">Kodni nusxalash</button><input id="code" aria-label="Natija kodi" placeholder="Kodni shu yerga qo'ying"><button class="btn" id="imp">Tiklash</button></div></details></div>
+</section>
+
+<style>
+.week{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding-block:16px;border-top:2px solid var(--line);align-items:start}
+.week .btn{padding:8px 12px;font-size:15px;margin-top:8px}
+.ds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.ds button{background:var(--card);border-radius:10px;padding:9px 9px 10px;text-align:left;font-size:14px;line-height:1.25;font-weight:600;display:flex;flex-direction:column;gap:3px;min-height:104px;hyphens:auto}
+.ds button b{font:800 24px/1 var(--hd)}
+.ds i{display:flex;gap:3px;margin-top:auto}.ds i u{flex:1;height:6px;border-radius:3px;background:var(--line)}.ds i .f{background:var(--ok)}
+.ds .now{background:var(--sun);color:#3a0719}.ds .now i u{background:#d9b71a}.ds .now i .f{background:#0b6b4f}
+@media(max-width:980px){.week{grid-template-columns:minmax(0,1fr)}.week>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:10px}.week .btn{margin:0}.ds{grid-template-columns:repeat(auto-fill,minmax(138px,1fr))}}
+#day .top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:16px}
+.wl{columns:3 260px;column-gap:26px;margin-top:14px;padding-bottom:50px}
+.wl button{display:flex;gap:10px;width:100%;text-align:left;padding:7px 0;border-bottom:1px solid var(--line);break-inside:avoid;align-items:center;line-height:1.25}
+.wl b{flex:1}.wl span{flex:1;color:var(--mute)}.wl img{width:28px;height:28px;background:#fff;border-radius:6px}
+#day .shifts button{background:var(--card);border:2px solid var(--line);padding-inline:12px}#day .shifts button b{color:var(--mute)}#day .shifts .done{border-color:var(--ok);color:var(--ok)}#day .shifts{flex:1 1 340px}
+</style>
+<section id="kunlar" class="view" hidden><div class="wrap sec"><h2>78 kunlik taqvim</h2><p>Har kun bitta mavzu, uch smena: ertalab, kunduzi, kechqurun. Xohlagan kundan boshlashingiz mumkin.</p><div id="weeks" style="margin-top:20px;padding-bottom:40px"></div></div></section>
+<section id="day" class="view" hidden><div class="wrap sec"><h2 id="dTitle"></h2><p id="dScene"></p><div class="top"><div class="shifts" id="dShifts"></div><button class="btn" data-go="kunlar">Taqvimga qaytish</button></div><div class="wl" id="dWords"></div></div></section>
+
+<style>
+#taksi .box{max-width:560px;margin:18px auto 40px;position:relative}
+#cv{display:block;width:100%;aspect-ratio:4/5;max-height:74vh;border-radius:16px;background:#3b2a33;touch-action:manipulation}
+#txOver{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;background:rgba(58,7,25,.86);color:#fff;border-radius:16px;overflow:auto}
+#txOver p{max-width:36ch}
+</style>
+<section id="taksi" class="view" hidden><div class="wrap sec"><h2>Tungi taksi</h2><p>Tepadagi o'zbekcha so'zning inglizchasi yozilgan qatorga o'ting. Klaviaturada ← va →, telefonda qatorga bosing.</p><div class="box"><canvas id="cv" aria-label="Taksi o'yini"></canvas><div id="txOver"></div></div></div></section>
+<section id="takror" class="view" hidden><div class="wrap sec"><h2>Takrorlash</h2><p id="rvTxt" style="max-width:60ch;margin-block:10px 18px"></p><button class="btn sun" id="rvGo">Takrorni boshlash</button><div class="wl" id="rvHard" style="margin-top:28px"></div></div></section>
+<section id="lugat" class="view" hidden><div class="wrap sec"><h2 id="lgT">Lug'at</h2><div style="margin-top:14px;max-width:460px"><input id="q" type="search" placeholder="Inglizcha yoki o'zbekcha so'z" aria-label="So'z qidirish"></div><div class="wl" id="lgL"></div><p style="padding-bottom:50px"><button class="btn" id="lgM">Yana ko'rsatish</button></p></div></section>
+
+<style>
+#play{position:fixed;inset:0;background:var(--bg);z-index:5;display:flex;flex-direction:column;overflow:auto}
+.pt{display:flex;align-items:center;gap:14px;padding:10px 18px;max-width:760px;width:100%;margin:0 auto}
+.bar{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--cherry);transition:width .25s}
+:root[data-theme=dark] .bar i{background:var(--sun)}
+#combo{font:800 17px var(--hd);min-width:34px;text-align:right}
+#stage{flex:1;max-width:760px;width:100%;margin:0 auto;padding:12px 18px 20px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.ask{color:var(--mute);font-weight:600}
+.big{font:800 clamp(30px,7vw,52px)/1.08 var(--hd);overflow-wrap:break-word;text-wrap:balance}
+.pic{width:150px;height:150px;background:#fff;border-radius:20px;padding:10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px;min-height:66px;font-weight:600;font-size:18px;line-height:1.25;text-align:left}
+@media(hover:hover){.opt:not(:disabled):hover{border-color:var(--cherry)}}
+.opt.ok{border-color:var(--ok);background:var(--ok);color:var(--bg)}.opt.no{border-color:var(--no);color:var(--no);animation:sh .3s}.opt.sel{border-color:var(--sun);background:var(--sun);color:#3a0719}.opt.gone{visibility:hidden}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.slot{min-height:62px;border-bottom:3px solid var(--ink);font:800 30px/1.4 var(--hd);display:flex;flex-wrap:wrap;gap:0 8px;padding:6px 2px;letter-spacing:.02em}
+.tiles{display:flex;flex-wrap:wrap;gap:8px}.tiles button{background:var(--card);border:2px solid var(--line);border-radius:10px;min-width:50px;padding:8px 14px;font-size:21px;font-weight:800}.tiles button:disabled{opacity:.2}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+#fb{position:sticky;bottom:0;background:var(--card);border-top:3px solid var(--line)}
+#fb>div{max-width:760px;margin:0 auto;padding:14px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between}
+#fb.ok{border-color:var(--ok)}#fb.no{border-color:var(--no)}#fb p{line-height:1.3}
+.chat{display:flex;flex-direction:column;gap:10px}
+.msg{max-width:84%;align-self:flex-start;display:flex;gap:9px;align-items:flex-end}
+.msg.me2{align-self:flex-end}
+.msg .av{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#3a0719}
+.msg p{background:var(--card);border-radius:18px 18px 18px 4px;padding:10px 15px}.msg.me2 p{background:var(--cherry);color:#fff;border-radius:18px 18px 4px 18px}
+.msg small{display:block;font-size:13px;font-weight:800;opacity:.75}
+.gap{border-bottom:3px dashed currentColor;padding:0 6px;font-weight:600;opacity:.85}.fil{font-weight:800;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}
+.rs{display:flex;flex-wrap:wrap;gap:6px 26px;font-size:19px}.rs b{font:800 34px/1 var(--hd);display:block}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:800;z-index:9;width:max-content;max-width:90vw}
+</style>
+<div id="play" role="dialog" aria-modal="true" aria-label="O'yin" hidden>
+<div class="pt"><button class="btn" id="quit">Chiqish</button><div class="bar"><i id="pb"></i></div><span id="combo"></span></div>
+<div id="stage"></div>
+<div id="fb" hidden><div><p id="fbT" aria-live="polite"></p><button class="btn sun" id="fbN">Davom</button></div></div>
+</div>
+<div id="toast" role="status" hidden></div>
+</main>
+<script src="data.js"></script>
+<script src="room.js"></script>
+<script src="app.js"></script>
+<script src="pics.js" async onload="picsReady()"></script>
+</body>
+</html>

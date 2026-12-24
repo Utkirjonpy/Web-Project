@@ -1,0 +1,196 @@
+#Meat, fish and dairy|Go'sht, baliq va sut mahsulotlari
+>Birinchi maosh! Go'sht do'konidasiz.
+Butcher:What can I get you? The [lamb] is very fresh today.
+Y:Half a kilo, please. And some [minced meat].
+Butcher:Anything else? We also sell [eggs] and cheese.
+Y:A dozen, please. And that big piece of [butter].
+beef=mol go'shti;lamb=qo'y go'shti;chicken=tovuq go'shti;turkey=kurka go'shti;minced meat=qiyma;steak=steyk;ribs=qovurg'a go'shti;sausage=kolbasa;liver=jigar;fish=baliq;salmon=losos;tuna=tunes;trout=gulmoy;prawns=krevetkalar;crab=qisqichbaqa;eggs=tuxumlar;omelette=quymoq (tuxumli);milk=sut;butter=sariyog';cheese=pishloq;cream=qaymoq;yoghurt=yogurt;sour cream=smetana;crisps=chipslar;chips=qovurilgan kartoshka;popcorn=popkorn;raw=xom;smoked=dudlangan
+#Fruit and nuts|Mevalar va yong'oqlar
+>Bozorda Maya bilan smuzi uchun meva tanlayapsiz.
+M:Let's get [strawberries] and bananas for the smoothie.
+Y:And a [pomegranate]. My grandma had a tree full of them.
+M:Lovely. Careful, I'm allergic to [peanuts].
+Y:No nuts, promise. What about a [watermelon]?
+apple=olma;pear=nok;peach=shaftoli;apricot=o'rik;plum=olxo'ri;cherries=gilos;strawberries=qulupnay;raspberries=malina;blueberries=ko'k chernika;grapes=uzum;fig=anjir;pomegranate=anor;quince=behi;persimmon=xurmo;dates=quritilgan xurmo;lemon=limon;grapefruit=greypfrut;tangerine=mandarin;pineapple=ananas;coconut=kokos;watermelon=tarvuz;melon=qovun;raisins=mayiz;almonds=bodom;walnuts=yong'oq;hazelnuts=funduk;peanuts=yeryong'oq;cashews=keshyu;ripe=pishgan;juicy=sersuv
+#Vegetables|Sabzavotlar
+>Bugun do'stlaringizga osh damlaysiz.
+M:What do we need for plov?
+Y:Lots of [carrots], onions and a whole head of [garlic].
+M:And for the salad?
+Y:Tomatoes, [cucumbers] and fresh herbs. Simple!
+potato=kartoshka;carrots=sabzi;onions=piyoz;garlic=sarimsoq;tomato=pomidor;cucumbers=bodring;cabbage=karam;cauliflower=gulkaram;broccoli=brokkoli;aubergine=baqlajon;courgette=qovoqcha;pumpkin=qovoq;pepper=bulg'or qalampiri;chilli=achchiq qalampir;beetroot=lavlagi;radish=rediska;turnip=sholg'om;spinach=ismaloq;lettuce=salat bargi;celery=selderey;peas=yashil no'xat;chickpeas=no'xat;beans=loviya;lentils=yasmiq;sweetcorn=makkajo'xori;mushrooms=qo'ziqorinlar;asparagus=sarsabil
+#Bread, desserts, seasoning|Non, shirinlik va ziravorlar
+>Uy bekasi sizni choyga chaqirdi.
+R:Would you like some [cake] or a biscuit?
+Y:Cake, please! It smells like [cinnamon].
+R:Well done! And there is [honey] in it instead of sugar.
+Y:Could you give me the [recipe]?
+bread=non;roll=bulochka;toast=qizartirilgan non;flour=un;dough=xamir;yeast=xamirturush;noodles=lag'mon, ugra;pasta=makaron;rice=guruch;dumplings=chuchvara;pancakes=quymoq (blin);cake=tort;pie=pirog;biscuit=pechenye;pastry=pishiriq;ice cream=muzqaymoq;honey=asal;jam=murabbo;sugar=shakar;salt=tuz;black pepper=qora murch;cinnamon=dolchin;ginger=zanjabil;cumin=zira;coriander=kashnich;basil=rayhon;mint=yalpiz;dill=shivit;vinegar=sirka;mustard=xantal;recipe=retsept
+#Eating and drinking|Yeyish va ichish
+>Tom bilan kofexonada tushlik.
+T:Careful, that soup is really [spicy].
+Y:I'm fine, I just need a [sip] of water. Or ten.
+T:Ha! Try this lemonade. It's a little [sour].
+Y:Mmm. Can we have another [bottle]?
+juice=sharbat;coffee=qahva;tea=choy;herbal tea=giyohli choy;hot chocolate=issiq shokolad;milkshake=sutli kokteyl;soft drink=salqin ichimlik;sparkling water=gazli suv;tap water=vodoprovod suvi;bottle=shisha idish;can=tunuka banka;jar=shisha banka;carton=karton quti;packet=paket;sip=ho'plam;bite=bir tishlam;chew=chaynamoq;swallow=yutmoq;taste=tatib ko'rmoq;sweet=shirin;sour=nordon;bitter=taxir;salty=sho'r;spicy=achchiq;tasty=mazali;fresh=yangi, sarhil;rotten=chirigan;thirsty=chanqagan;hungry=och
+#Cooking and restaurants|Oshxona va restoran
+>Leo tug'ilgan kunini restoranda nishonlayapti.
+Waiter:Good evening. Do you have a [reservation]?
+L:Yes, for five. Could we see the [menu], please?
+Waiter:Of course. Our [chef] recommends the grilled fish.
+L:Perfect. And one [bill] at the end, it's on me!
+menu=menyu;waiter=ofitsiant;chef=bosh oshpaz;starter=yengil birinchi taom;main course=asosiy taom;dessert=shirinlik;bill=hisob;tip=choychaqa;reservation=band qilingan joy;order=buyurtma bermoq;takeaway=olib ketiladigan taom;leftovers=ortib qolgan ovqat;napkin=salfetka;boil=qaynatmoq;fry=qovurmoq;bake=duxovkada pishirmoq;roast=qovurib pishirmoq;grill=panjarada pishirmoq;steam=bug'da pishirmoq;chop=to'g'ramoq;slice=tilimlamoq;peel=po'stini archmoq;grate=qirg'ichdan chiqarmoq;stir=kovlamoq;mix=aralashtirmoq;pour=quymoq;melt=eritmoq;burnt=kuygan
+#Jobs|Kasblar
+>Ishdagi birinchi kun. Hamma o'z kasbini aytib tanishadi.
+T:This is Sara. She's a [software developer].
+Y:Hi! And who is the man with the camera?
+T:That's Ben, our [photographer]. He used to be a chef.
+Y:My father is an [engineer], so I always wanted to work with a team like this.
+accountant=buxgalter;architect=me'mor;baker=novvoy;builder=quruvchi;butcher=qassob;carpenter=duradgor;cashier=kassir;cleaner=farrosh;dentist=tish shifokori;designer=dizayner;electrician=elektrik;engineer=muhandis;farmer=dehqon;firefighter=o't o'chiruvchi;hairdresser=sartarosh;journalist=jurnalist;librarian=kutubxonachi;mechanic=mexanik;nurse=hamshira;photographer=suratkash;pilot=uchuvchi;plumber=santexnik;scientist=olim;software developer=dasturchi;surgeon=jarroh;tailor=tikuvchi;tour guide=gid;translator=tarjimon;vet=mol shifokori
+#Working conditions|Mehnat sharoitlari
+>HR bilan shartnoma suhbati.
+HR:Your [salary] will be paid monthly.
+Y:And what about [overtime]?
+HR:We pay extra for it. You also get 25 days of [annual leave].
+Y:Is this a [full-time] position? I also study in the evenings.
+salary=oylik maosh;wage=soatbay ish haqi;overtime=qo'shimcha ish vaqti;bonus=mukofot puli;pay rise=maosh oshishi;annual leave=yillik ta'til;day off=dam olish kuni;sick leave=kasallik ta'tili;maternity leave=dekret ta'tili;full-time=to'liq stavkali;part-time=yarim stavkali;permanent=doimiy;temporary=vaqtinchalik;freelancer=frilanser;shift=smena;employer=ish beruvchi;employee=xodim;colleague=hamkasb;trainee=stajyor;contract=mehnat shartnomasi;hire=ishga olmoq;resign=ishdan bo'shash haqida ariza bermoq;be fired=ishdan haydalmoq;be made redundant=shtat qisqarishiga tushmoq;retire=nafaqaga chiqmoq;unemployed=ishsiz;promotion=lavozim oshishi
+#Industries and departments|Sohalar va bo'limlar
+>Bino katta, bo'limlar ko'p. Kimga murojaat qilish kerak?
+Y:My laptop won't start. Who do I call?
+T:The [IT department], second floor.
+Y:And if I have a question about my holidays?
+T:That's [human resources]. For money, go to [accounting].
+industry=sanoat, soha;agriculture=qishloq xo'jaligi;construction=qurilish sohasi;manufacturing=ishlab chiqarish sanoati;mining=konchilik;fishing=baliqchilik;tourism=turizm;hospitality=mehmondo'stlik sohasi;healthcare=sog'liqni saqlash;education=ta'lim;entertainment=ko'ngilochar soha;advertising=reklama sohasi;fashion=moda;energy=energetika;transportation=transport sohasi;real estate=ko'chmas mulk;finance=moliya;retail=chakana savdo;department=bo'lim;human resources=kadrlar bo'limi;IT department=axborot texnologiyalari bo'limi;accounting=buxgalteriya;sales=sotuv bo'limi;purchasing=xarid bo'limi;customer service=mijozlarga xizmat bo'limi;head office=bosh idora;branch=filial
+#Office equipment|Ofis jihozlari
+>Printer yana ishlamayapti.
+Y:The [printer] says it needs help. Same here.
+T:Is there any paper? Look in the [drawer].
+Y:Found it. And who took my [stapler]?!
+T:That's the biggest mystery of this office.
+desk=yozuv stoli;office chair=ofis kursisi;drawer=tortma;filing cabinet=hujjatlar shkafi;computer=kompyuter;laptop=noutbuk;keyboard=klaviatura;screen=ekran;printer=printer;scanner=skaner;photocopier=nusxa ko'chirish apparati;projector=proyektor;headset=mikrofonli quloqchin;stapler=stepler;paper clip=qog'oz qisqich;hole punch=dirokol;sticky notes=yopishqoq eslatma qog'ozlari;highlighter=marker;pencil=qalam;rubber=o'chirg'ich;ruler=chizg'ich;notebook=bloknot;folder=papka;envelope=konvert;sticky tape=yopishqoq lenta;calculator=kalkulyator;whiteboard=oq doska;noticeboard=e'lonlar taxtasi
+#Money|Pul va moliya
+>Bankda birinchi hisob raqam ochyapsiz.
+Clerk:Would you like to [open an account]?
+Y:Yes. Can I also [transfer] money abroad?
+Clerk:Of course. Here is your [debit card].
+Y:Great. My plan is to [save] for a trip in spring.
+cash=naqd pul;coin=tanga;banknote=banknot;currency=valyuta;exchange rate=valyuta kursi;bank account=bank hisobi;open an account=hisob ochmoq;debit card=debet karta;credit card=kredit karta;cash machine=bankomat;withdraw=pul yechib olmoq;transfer=pul o'tkazmoq;save=pul jamg'armoq;spend=sarflamoq;borrow=qarzga olmoq;lend=qarzga bermoq;owe=qarzdor bo'lmoq;debt=qarz;loan=bank krediti;mortgage=ipoteka;interest rate=foiz stavkasi;income=daromad;expenses=xarajatlar;budget=budjet;profit=foyda;loss=zarar;tax=soliq;receipt=chek;invoice=hisob-faktura;afford=qurbi yetmoq
+#At work|Ish jarayonida
+>Birinchi og'ir hafta.
+T:You look tired. Too much work?
+Y:I'm completely [snowed under]. Three reports by tomorrow!
+T:Let me help. We can [share the workload].
+Y:Thanks. Then I can [take on] the client call too.
+snowed under=ishga ko'milib ketgan;have your hands full=qo'li ishdan bo'shamaslik;take on=zimmasiga olmoq;step down=lavozimdan ketmoq;get ahead=ishda oldinga o'smoq;go the extra mile=kutilganidan ko'proq harakat qilmoq;share the workload=ish yukini bo'lishmoq;career ladder=martaba pillapoyasi;dead-end job=istiqbolsiz ish;hands-on experience=amaliy tajriba;nine-to-five=9 dan 5 gacha bo'lgan ish;work from home=uydan ishlamoq;take time off=ishdan javob olmoq;set a goal=maqsad qo'ymoq;achieve=erishmoq;burn out=ishdan charchab tugamoq;run late=kechikayotgan bo'lmoq;put off=keyinga surmoq;deal with=hal qilmoq;carry out=bajarmoq;be in charge of=mas'ul bo'lmoq;challenging=qiyin, lekin qiziqarli;rewarding=mamnuniyat beradigan;tight deadline=qisqa muddat
+#Meetings|Majlis va taqdimot
+>Ertalabki majlis. Siz birinchi marta slayd ko'rsatasiz.
+T:Welcome, everyone. The [agenda] is on the screen.
+Y:Good morning. Today I'd like to [give a presentation] on our new app.
+Sara:Can I [interrupt] you for a second? Is this the final version?
+Y:Not yet. I'll [take questions] at the end, if that's okay.
+agenda=kun tartibi;meeting=majlis;conference call=guruhli qo'ng'iroq;minutes=majlis bayonnomasi;take minutes=bayonnoma yozmoq;attend a meeting=majlisda qatnashmoq;absent=yo'q, kelmagan;give a presentation=taqdimot qilmoq;slide=slayd;audience=tinglovchilar;handout=tarqatma material;interrupt=gapini bo'lmoq;take questions=savollarga javob bermoq;suggest=taklif qilmoq;agree=rozi bo'lmoq;disagree=qo'shilmaslik;vote=ovoz bermoq;reach an agreement=kelishuvga erishmoq;run out of time=vaqti tugab qolmoq;sum up=xulosalamoq;objective=maqsad;strategy=strategiya;deadline=oxirgi muddat;chart=diagramma;action points=bajariladigan ishlar ro'yxati
+#Business idioms|Ishbilarmon iboralar
+>Muzokara: hamma iboralar bilan gapiradi.
+T:Okay team, let's [get the ball rolling].
+Sara:Can you give me a [ballpark figure]?
+T:[In a nutshell]: it's double last year's budget.
+Sara:Wow. Then we really need to [think outside the box].
+get the ball rolling=ishni boshlab yubormoq;ballpark figure=taxminiy raqam;in a nutshell=qisqa qilib aytganda;think outside the box=noodatiy fikrlamoq;on the same page=fikri bir xil;touch base=qisqacha gaplashib olmoq;get down to business=asosiy ishga o'tmoq;business as usual=hammasi odatdagidek;the ball is in your court=endi navbat sizda;red tape=qog'ozbozlik;move the goalposts=shartlarni yo'l-yo'lakay o'zgartirmoq;by the book=qoidaga qat'iy amal qilib;clinch the deal=bitimni imzolatmoq;corner the market=bozorni egallab olmoq;ahead of the game=raqobatchilardan oldinda;throw money down the drain=pulni havoga sovurmoq;in the red=zararda;in the black=foydada;game plan=harakat rejasi;call it a day=ishni bugunga tugatmoq;cut to the chase=gapning po'stkallasiga o'tmoq;a win-win=hammaga foydali yechim
+#Applying for a job|Ishga ariza
+>Maya ham yangi ish qidiryapti. Endi siz maslahat berasiz.
+M:Can you check my [CV]?
+Y:Sure. Your [work experience] is great, put it at the top.
+M:And who can be my [references]?
+Y:Your old manager. Now write a short [cover letter] and send it!
+CV=rezyume;cover letter=hamrohlik xati;application form=ariza shakli;apply=ariza topshirmoq;vacancy=bo'sh ish o'rni;job interview=ish suhbati;candidate=nomzod;qualifications=malaka hujjatlari;work experience=ish tajribasi;skills=ko'nikmalar;references=tavsiya beruvchilar;achievements=yutuqlar;strengths=kuchli tomonlar;weaknesses=zaif tomonlar;responsible for=mas'ul;available=bo'sh, tayyor;job offer=ish taklifi;accept=qabul qilmoq;turn down=rad etmoq;negotiate=savdolashmoq, kelishmoq;probation period=sinov muddati;recruiter=ishga oluvchi mutaxassis;training=malaka oshirish;proficient=mohir;track record=erishilgan natijalar tarixi
+#Workplace skills|Ish ko'nikmalari
+>Uch oylik natijalar suhbati.
+Boss:Your [time management] is excellent.
+Y:Thank you. I want to improve my [public speaking].
+Boss:Good. You're a [fast learner], so it won't take long.
+Y:And I'd love to try [leading a team] one day.
+teamwork=jamoada ishlash;leadership=yetakchilik;leading a team=jamoani boshqarish;communication skills=muloqot ko'nikmalari;time management=vaqtni boshqarish;problem-solving=muammo yechish;decision-making=qaror qabul qilish;public speaking=omma oldida nutq so'zlash;customer care=mijozlarga g'amxo'rlik;data analysis=ma'lumotlar tahlili;project management=loyihani boshqarish;attention to detail=mayda narsalarga e'tibor;fast learner=tez o'rganuvchi;motivated=g'ayratli;organized=tartibli;flexible=moslashuvchan;punctual=vaqtga rioya qiladigan;creative=ijodkor;practical=amaliy fikrlaydigan;professional=professional;independent=mustaqil;computer skills=kompyuter savodxonligi;driving licence=haydovchilik guvohnomasi;work under pressure=bosim ostida ishlay olmoq;multitask=bir vaqtda bir necha ish qilmoq
+#Transport|Transport
+>Metro ish tashlashi! Ishga qanday borasiz?
+Y:There are no trains today. How do I get to work?
+M:Take the [tram] to the bridge, then walk.
+Y:Or I could [ride a bike]. Oh wait, it was stolen...
+M:Then ask Leo to [give you a lift]!
+car=yengil mashina;bus=avtobus;coach=shaharlararo avtobus;train=poyezd;underground=metro;tram=tramvay;taxi=taksi;lorry=yuk mashinasi;van=furgon;motorcycle=mototsikl;scooter=skuter;plane=samolyot;helicopter=vertolyot;ferry=parom;boat=qayiq;ship=kema;bus stop=avtobus bekati;train station=poyezd vokzali;platform=perron;ticket=chipta;fare=yo'l haqi;passenger=yo'lovchi;pedestrian=piyoda;get on=transportga chiqmoq;get off=transportdan tushmoq;ride a bike=velosiped haydamoq;give you a lift=mashinada eltib qo'ymoq;rush hour=tirband vaqt;traffic jam=tirbandlik
+#Driving|Mashina haydash
+>Leo mashinasini berdi. Omad!
+L:Put on your [seatbelt] first. Now start slowly.
+Y:Which one is the [brake]?!
+L:The middle one! And slow down before the [roundabout].
+Y:Leo, why is that red light flashing? Do we need [petrol]?
+steering wheel=rul;seatbelt=xavfsizlik kamari;brake=tormoz;accelerator=gaz pedali;clutch=ssepleniye;gear=uzatma (peredacha);horn=signal;headlights=old chiroqlar;windscreen=old oyna;wheel=g'ildirak;tyre=shina;boot=yukxona;engine=dvigatel;petrol=benzin;petrol station=yoqilg'i quyish shoxobchasi;car park=avtoturargoh;traffic lights=svetofor;roundabout=aylanma chorraha;junction=chorraha;motorway=avtomagistral;speed limit=tezlik chegarasi;overtake=quvib o'tmoq;reverse=orqaga yurmoq;park=mashinani qo'ymoq;break down=buzilib qolmoq;flat tyre=teshilgan shina;parking ticket=noto'g'ri to'xtash jarimasi;accident=avariya
+#Directions|Yo'l ko'rsatish
+>Telefon o'chdi, xarita yo'q. Yo'l so'rash kerak.
+Y:Excuse me, I'm lost. Where is the river?
+Man:Go [straight on], then turn left at the traffic lights.
+Y:Is it far?
+Man:No, it's [opposite] the old church. You'll see a big [bridge].
+map=xarita;left=chap;right=o'ng;straight on=to'g'riga;turn=burilmoq;corner=muyulish;block=kvartal;crossroads=chorraha;zebra crossing=piyodalar o'tish yo'li;pavement=yo'lak;bridge=ko'prik;tunnel=tunnel;signpost=yo'l ko'rsatkich;opposite=ro'parasida;next to=yonida;between=orasida;behind=orqasida;in front of=oldida;past=yonidan o'tib;north=shimol;south=janub;east=sharq;west=g'arb;near=yaqin;far=uzoq;lost=adashgan;ask for directions=yo'l so'ramoq;landmark=mo'ljal, diqqatga sazovor joy
+#Travel and hotels|Sayohat va mehmonxona
+>Bahor! Do'stlar bilan dam olishga uchasiz.
+M:Do you have your [passport]?
+Y:Yes. And my [boarding pass] is on my phone.
+L:Guys, our flight is [delayed] by two hours...
+M:Great, more time for coffee. Did you book a [double room]?
+passport=pasport;visa=viza;suitcase=chamadon;hand luggage=qo'l yuki;airport=aeroport;check in=ro'yxatdan o'tmoq;boarding pass=samolyotga chiqish taloni;departure gate=chiqish darvozasi;customs=bojxona;security=xavfsizlik nazorati;runway=uchish yo'lagi;take off=uchib ketmoq;land=qo'nmoq;delayed=kechiktirilgan;cancelled=bekor qilingan;window seat=deraza yonidagi joy;aisle seat=yo'lak yonidagi joy;hotel=mehmonxona;hostel=yotoqxona-mehmonxona;reception=qabulxona;double room=ikki kishilik xona;single room=bir kishilik xona;room service=xonaga xizmat;vacancy=bo'sh xona;check out=xonani topshirmoq;souvenir=esdalik sovg'asi;sightseeing=diqqatga sazovor joylarni tomosha qilish;exchange money=pul almashtirmoq
+#Travel expressions|Sayohat iboralari
+>Sayohat iboralari bilan kundalik yozyapsiz.
+L:This village is really [off the beaten track].
+Y:I love it. No [tourist traps], no queues.
+M:I'm a bit [homesick] though. I miss my bed.
+L:Three more days! This is a [once-in-a-lifetime] trip.
+off the beaten track=sayyoh kam boradigan joyda;tourist traps=sayyohlarni shiluvchi joylar;homesick=uyini sog'ingan;once-in-a-lifetime=umrda bir keladigan;itchy feet=sayohatga ishtiyoq;culture shock=madaniy zarba;get away from it all=hammasidan uzoqlashib dam olmoq;look forward to=intiqlik bilan kutmoq;see off=kuzatib qo'ymoq;set off=yo'lga chiqmoq;stop over=yo'lda to'xtab o'tmoq;in advance=oldindan;out of season=mavsumdan tashqari;run-down=qarovsiz, eskirgan;leg of the journey=safarning bir bosqichi;travel light=kam yuk bilan yurmoq;look around=atrofni aylanib ko'rmoq;hit the road=yo'lga tushmoq;live out of a suitcase=doim yo'lda yashamoq;get lost=adashib qolmoq;show around=aylantirib ko'rsatmoq;adventure=sarguzasht;local=mahalliy aholi
+#Camping and cycling|Lager va velosiped
+>Tog'da tunash. Kim chodir tikadi?
+L:Who knows how to [put up a tent]?
+Y:I do! But where are the [tent pegs]?
+M:Oops. I have the [torch] and the matches at least.
+Y:Then let's [build a fire] and call it a romantic night.
+tent=chodir;put up a tent=chodir tikmoq;tent pegs=chodir qoziqlari;sleeping bag=uxlash xaltasi;air bed=puflanadigan matras;campsite=lager joyi;campfire=gulxan;build a fire=olov yoqmoq;torch=qo'l chirog'i;matches=gugurt;thermos=termos;camping stove=lager plitasi;penknife=qalamtarosh;insect repellent=hasharotga qarshi vosita;hiking boots=tog' poyabzali;hammock=gamak;compass=kompas;caravan=yashash furgoni;bicycle=velosiped;helmet=dubulg'a;pedal=pedal;saddle=egar;handlebars=velosiped ruli;chain=zanjir;pump=nasos;bell=qo'ng'iroqcha;cycle path=velosiped yo'lagi;puncture=teshik (shinada)
+#Beach|Plyaj
+>Nihoyat dengiz!
+M:Don't forget the [sunscreen]. You burn in five minutes.
+Y:Too late. Can I sit under your [parasol]?
+L:Come into the water! The [waves] are amazing!
+Y:In a minute, I'm building a [sandcastle].
+beach=plyaj;sea=dengiz;sand=qum;waves=to'lqinlar;tide=suv ko'tarilishi va qaytishi;shells=chig'anoqlar;seaweed=dengiz o'ti;pebbles=mayda silliq toshlar;sandcastle=qum qasri;parasol=plyaj soyaboni;deckchair=shezlong;beach towel=plyaj sochig'i;sunscreen=quyoshdan himoya kremi;sunburn=quyoshda kuyish;suntan=quyoshda qorayish;swimsuit=ayollar cho'milish kiyimi;swimming trunks=cho'milish shortigi;flip-flops=shippak;lifeguard=qutqaruvchi;surfboard=syorf taxtasi;snorkel=nafas olish naychasi;flippers=lastlar;sailing boat=yelkanli qayiq;harbour=bandargoh;pier=pirs;lighthouse=mayoq;island=orol;coast=sohil
+#Weather|Ob-havo
+>Qaytish yo'lida havo aynidi.
+L:Look at those clouds. There's a [storm] coming.
+Y:Did you hear that [thunder]?
+M:The [forecast] said sunny! I left my coat at home.
+Y:It's [pouring] now. Run to the car!
+weather=ob-havo;forecast=ob-havo ma'lumoti;sunny=quyoshli;cloudy=bulutli;windy=shamolli;foggy=tumanli;rain=yomg'ir;pouring=quyib yog'ayotgan;drizzle=shivalab yog'ish;snow=qor;hail=do'l;frost=qirov;ice=muz;storm=bo'ron;thunder=momaqaldiroq;lightning=chaqmoq;hurricane=dovul;flood=suv toshqini;drought=qurg'oqchilik;heatwave=jazirama;rainbow=kamalak;temperature=harorat;freezing=muzlatadigan sovuq;chilly=salqin;warm=iliq;boiling=jazirama issiq;humid=nam, dim;puddle=ko'lmak;climate=iqlim
+#Geography|Geografik joylar
+>Yo'lda derazadan manzara. Leo hammasini sanaydi.
+L:Did you know this [valley] was made by ice?
+M:Leo, please. We just want to swim in the [lake].
+Y:Look, a [waterfall]! Can we stop there?
+L:Yes! And from the [cliff] you can see the whole coast.
+mountain=tog';hill=tepalik;valley=vodiy;volcano=vulqon;cliff=jar, qoya;cave=g'or;rock=qoyatosh;river=daryo;stream=soy;waterfall=sharshara;lake=ko'l;pond=hovuz;swamp=botqoq;ocean=okean;coral reef=marjon rifi;desert=cho'l;dune=qum barxani;oasis=voha;forest=o'rmon;rainforest=tropik o'rmon;meadow=o'tloq;glacier=muzlik;iceberg=aysberg;canyon=kanyon;peninsula=yarim orol;continent=qit'a;horizon=ufq;landscape=manzara;polar region=qutb hududi
+#Environment|Ekologiya
+>Mahallada shanbalik. Siz ham borasiz.
+Volunteer:Thanks for coming! We're cleaning up all this [plastic waste].
+Y:It's terrible. Do you [recycle] it after?
+Volunteer:Yes. And next month we plant 200 trees to fight [air pollution].
+Y:Count me in. Small steps also [reduce] our footprint.
+environment=atrof-muhit;pollution=ifloslanish;air pollution=havo ifloslanishi;global warming=global isish;climate change=iqlim o'zgarishi;greenhouse gases=issiqxona gazlari;carbon footprint=uglerod izi;fossil fuels=qazilma yoqilg'i;coal=ko'mir;solar power=quyosh energiyasi;wind turbine=shamol generatori;renewable energy=qayta tiklanuvchi energiya;deforestation=o'rmonlarning kesilishi;endangered=yo'qolish xavfidagi;extinct=qirilib ketgan;plastic waste=plastik chiqindi;landfill=chiqindixona;recycle=qayta ishlamoq;reuse=qayta foydalanmoq;reduce=kamaytirmoq;protect=himoya qilmoq;waste=isrof qilmoq;harmful=zararli;eco-friendly=tabiatga zararsiz;shortage=taqchillik;wildlife=yovvoyi tabiat;sustainable=barqaror
+#Pets and farm animals|Uy va ferma hayvonlari
+>Eshik oldida mushukcha topib oldingiz.
+Y:Maya, there's a [kitten] outside our door!
+M:Aww! She has no [collar]. Is she hungry?
+Y:Look, she's [purring]. Can we keep her?
+M:Ask Mrs. Reed. She only has a [goldfish]...
+kitten=mushukcha;puppy=kuchukcha;rabbit=quyon;hamster=og'maxon;goldfish=tilla baliqcha;parrot=to'tiqush;tortoise=toshbaqa;horse=ot;donkey=eshak;cow=sigir;bull=buqa;calf=buzoq;sheep=qo'y;lamb=qo'zi;goat=echki;hen=tovuq;rooster=xo'roz;duck=o'rdak;goose=g'oz;cage=qafas;collar=bo'yinbog';leash=yetaklash tasmasi;purring=xurillayotgan;bark=vovullamoq;fur=mo'yna;tail=dum;paw=panja;feed=ovqatlantirmoq;stable=otxona;barn=molxona
+#Wild animals|Yovvoyi hayvonlar
+>Tabiat muzeyi. Tomning qizi savolga tutadi.
+Girl:Which one is the fastest?
+Y:The [cheetah]. Faster than your dad's car!
+Girl:And why does the [giraffe] have a long neck?
+Y:To eat from tall trees. Look, that [bear] is waving at you!
+lion=sher;tiger=yo'lbars;cheetah=gepard;wolf=bo'ri;fox=tulki;bear=ayiq;polar bear=oq ayiq;elephant=fil;giraffe=jirafa;zebra=zebra;rhino=karkidon;hippo=begemot;camel=tuya;deer=bug'u;monkey=maymun;kangaroo=kenguru;squirrel=olmaxon;hedgehog=tipratikan;bat=ko'rshapalak;beaver=qunduz;snake=ilon;lizard=kaltakesak;crocodile=timsoh;frog=qurbaqa;horn=shox;claws=tirnoqlar;hunt=ovlamoq;roar=o'kirmoq;prey=o'lja;herd=poda

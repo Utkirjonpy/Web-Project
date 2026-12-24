@@ -1,0 +1,28 @@
+5:clean
+5:paper
+10:knife
+10:fork
+14:heel
+15:shirt
+15:shorts
+17:young
+18:patient
+19:anxious
+19:sad
+19:exhausted
+20:only child
+33:bill
+33:chop
+47:passport
+49:air bed
+49:pump
+55:herd
+59:climb
+59:kick
+59:lift
+60:athletics
+60:swimming
+64:keyboard
+76:password
+78:gas
+78:experiment
